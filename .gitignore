@@ -1,0 +1,7 @@
+# Yerel çalışma veritabanı ve geçici dosyalar
+storage/*.sqlite
+storage/*.sqlite-shm
+storage/*.sqlite-wal
+dist/
+.DS_Store
+.env

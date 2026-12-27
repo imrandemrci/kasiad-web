@@ -1,0 +1,532 @@
+[
+  {
+    "legacy_id": 129,
+    "company_name": "Alya Mensucat Tekstil San. ve Tic. A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 149,
+    "company_name": "Karkim İlaç ve Gübre Sanayi Ticaret Ltd.Şti.",
+    "sector": "Gıda & Tarım"
+  },
+  {
+    "legacy_id": 146,
+    "company_name": "Maritaş Denim Sanayi ve Ticaret A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 98,
+    "company_name": "Narteks Tekstil San. ve Tic. A.Ş.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 150,
+    "company_name": "Rookz Port Karaçay Gayrimenkul",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 103,
+    "company_name": "Aalen Global Yemek Servisi San. ve Tic. A.Ş.",
+    "sector": "Gıda & Tarım"
+  },
+  {
+    "legacy_id": 132,
+    "company_name": "Aderin Yapı İnş. Gıda Taş.Muh.Yak.Paz.San. ve Tic. A.Ş.",
+    "sector": "İnşaat"
+  },
+  {
+    "legacy_id": 81,
+    "company_name": "AGA KUMAŞ SAN. VE TİC. LTD. ŞTİ.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 120,
+    "company_name": "Ak Eray Tekstil Makina Hırdavat San. ve Tic. Ltd. Şti",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 2,
+    "company_name": "AK YILDIZ METAL SAN. TİC. LTD. ŞTİ.",
+    "sector": "Metal & Mutfak Eşyası"
+  },
+  {
+    "legacy_id": 4,
+    "company_name": "AKEDAŞ ELEKTRİK DAĞITIM A.Ş.",
+    "sector": "Elektrik Dağıtım"
+  },
+  {
+    "legacy_id": 5,
+    "company_name": "AKEDAŞ ELEKTRİK PERAKENDE SATIŞ A.Ş.",
+    "sector": "Elektrik Dağıtım"
+  },
+  {
+    "legacy_id": 6,
+    "company_name": "ALTEKS BOYA VE KASAR SAN. LTD. ŞTİ.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 90,
+    "company_name": "ARATEKS SANAYİ VE TİCARET A.Ş.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 141,
+    "company_name": "Argento Tekstil Ticaret ve Sanayi A.Ş.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 8,
+    "company_name": "ARIKAN MENSUCAT SAN. VE TİC. A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 9,
+    "company_name": "ARSAN TEKSTİL A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 76,
+    "company_name": "ASFE MEKANİK MÜHENDİSLİK TİC. SAN. LTD. ŞTİ.",
+    "sector": "Makine & Mühendislik"
+  },
+  {
+    "legacy_id": 10,
+    "company_name": "ASKON EĞİTİM ÖĞRETİM İNSAN KAYN.DANIŞ. MÜH. YAZ. DIŞ TİCARET LTD.ŞTİ.",
+    "sector": "Danışmanlık"
+  },
+  {
+    "legacy_id": 107,
+    "company_name": "Atlas Giyim San. ve Tic. A.Ş.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 127,
+    "company_name": "Aykut Mutfak Gereçleri San. ve Tic. Ltd.Şti.",
+    "sector": "Metal & Mutfak Eşyası"
+  },
+  {
+    "legacy_id": 113,
+    "company_name": "Balhan Tekstil İnşaat Otomotiv San. ve Tic. A.Ş.",
+    "sector": "İnşaat"
+  },
+  {
+    "legacy_id": 11,
+    "company_name": "BALSUYU MENSUCAT SAN. TİC. A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 140,
+    "company_name": "Batı Kipaş Kağıt San. ve Tic. A.Ş.",
+    "sector": "Kağıt Sanayi"
+  },
+  {
+    "legacy_id": 88,
+    "company_name": "Bayazıt Mühendislik Makina Isı Sistemleri İnşaat San. ve Tic. Ltd. Şti.",
+    "sector": "İnşaat"
+  },
+  {
+    "legacy_id": 12,
+    "company_name": "BETON YAPI A.Ş.",
+    "sector": "İnşaat"
+  },
+  {
+    "legacy_id": 91,
+    "company_name": "BONERA TUTKU METAL MUTF.EŞY.PLS.İÇ VE DIŞ TİC.SAN.LTD.ŞTİ.",
+    "sector": "Metal & Mutfak Eşyası"
+  },
+  {
+    "legacy_id": 126,
+    "company_name": "Çağkim Yapı Kimyasalları Madencilik San. Ve Tic. A.Ş.",
+    "sector": "İnşaat"
+  },
+  {
+    "legacy_id": 121,
+    "company_name": "Centeks Mak.Ant.Teks.Loj. Gıda Amb.San. ve Tic. Ltd.Şti.",
+    "sector": "Gıda & Tarım"
+  },
+  {
+    "legacy_id": 15,
+    "company_name": "ÇMS ÇAVUŞ METAL TEKSTİL LOJ. VE TAŞ. SAN. TİC. A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 112,
+    "company_name": "Daro Mensucat San. ve Tic. Ltd. Şti.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 125,
+    "company_name": "Derelioğlu Group Tekstil San. ve Tic. Ltd. Şti.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 136,
+    "company_name": "DGA Havacılık Tarım Gıda Hay. Zirai İlaç San. ve Tic. Ltd.Şti.",
+    "sector": "Gıda & Tarım"
+  },
+  {
+    "legacy_id": 144,
+    "company_name": "DMP Yapı Sanayi ve Ticaret A.Ş.",
+    "sector": "İnşaat"
+  },
+  {
+    "legacy_id": 16,
+    "company_name": "DOĞAN TEKSTİL A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 84,
+    "company_name": "DOKUBOY DOKUMACILAR TEKSTİL MADENCİLİK SAN. TİC. A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 77,
+    "company_name": "DONE MENSUCAT SAN. VE TİC. A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 17,
+    "company_name": "DORU MOBİLYA DAY. TÜK. MAL. PAZ. LTD. ŞTİ.",
+    "sector": "Mobilya"
+  },
+  {
+    "legacy_id": 18,
+    "company_name": "EKEN DEMİR ÇELİK İNŞ.PET.TEKS.GIDA PAZ.SAN. VE TİC. LTD. ŞTİ.",
+    "sector": "Gıda & Tarım"
+  },
+  {
+    "legacy_id": 73,
+    "company_name": "ELEMENT PROJE MÜŞAVİRLİK TEKNOLOJİ MÜHENDİSLİK İNŞAAT MAKİNA ISI SİSTEMLERİ SAN. VE TİC. A.Ş.",
+    "sector": "İnşaat"
+  },
+  {
+    "legacy_id": 82,
+    "company_name": "ELVİN ECZANESİ",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 19,
+    "company_name": "EMİRMAHMUTOĞLU SİGORTA ARACILIK HİZMETLERİ LTD.ŞTİ.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 20,
+    "company_name": "ENSAR TEKSTİL SANAYİ VE TİCARET A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 148,
+    "company_name": "Erşahan Elektrik Elektronik Sanayi ve Ticaret Ltd. Şti.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 131,
+    "company_name": "Eslon Mutfak Eşyaları San. Tic. Ltd. Şti.",
+    "sector": "Metal & Mutfak Eşyası"
+  },
+  {
+    "legacy_id": 21,
+    "company_name": "EZEL MENSUCAT TİC. VE SAN. A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 23,
+    "company_name": "GEMCİLER GÜVEN METAL SAN. VE TİC. A.Ş.",
+    "sector": "Metal & Mutfak Eşyası"
+  },
+  {
+    "legacy_id": 25,
+    "company_name": "GÜLBAK BAKALİT",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 26,
+    "company_name": "HAS DOKUMA SAN. VE TİC. A.Ş.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 152,
+    "company_name": "Hascevher Metal Sanayi ve Ticaret A.Ş.",
+    "sector": "Metal & Mutfak Eşyası"
+  },
+  {
+    "legacy_id": 153,
+    "company_name": "Hascevher Tekstil Sanayi ve Ticaret A.Ş.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 117,
+    "company_name": "HCM Özdal İnşaat Tekstil Ltd. Şti.",
+    "sector": "İnşaat"
+  },
+  {
+    "legacy_id": 138,
+    "company_name": "Hey Teknoloji Yazılım Danışmanlık San. ve Tic. Ltd. şti.",
+    "sector": "Danışmanlık"
+  },
+  {
+    "legacy_id": 147,
+    "company_name": "HG Halil Gürsoy Sağlık Hizmetleri Sanayi ve Ticaret A.Ş.",
+    "sector": "Sağlık"
+  },
+  {
+    "legacy_id": 99,
+    "company_name": "Hidro Plastik San. ve Tic. A.Ş.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 105,
+    "company_name": "Hisarmak Makine Enerji Tesisat San. ve Tic. Ltd.Şti.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 142,
+    "company_name": "İHAKA Rehabilitasyon Özel Eğitim Kurumları San.Tic.Ltd.Şti.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 28,
+    "company_name": "İMİSK A.Ş.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 29,
+    "company_name": "İSFA METAL TEKSTİL SAN. VE TİC. A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 30,
+    "company_name": "İSKUR BOYA TEKSTİL TİC. VE SAN. A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 31,
+    "company_name": "İSKUR DENİM İŞLETMELERİ A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 32,
+    "company_name": "İSKUR TEKSTİL ENERJİ TİC. VE SAN. A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 33,
+    "company_name": "JEOTEKS TEKSTİL İTH-İHR. SAN. VE TİC. LTD. ŞTİ.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 34,
+    "company_name": "KAHRAMANMARAŞ KAĞIT SANAYİ A.Ş.",
+    "sector": "Kağıt Sanayi"
+  },
+  {
+    "legacy_id": 36,
+    "company_name": "KARACASU TEKSTİL SAN. VE TİC. A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 37,
+    "company_name": "KAYAŞ KURUBUZ ANB. PLS. GIDA YAL. SIN. GAZ TİC. İŞ. A.Ş.",
+    "sector": "Gıda & Tarım"
+  },
+  {
+    "legacy_id": 39,
+    "company_name": "KEMAK A.Ş.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 40,
+    "company_name": "KENT LASTİK KAPLAMA SAN. TİC. LTD. ŞTİ.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 71,
+    "company_name": "KERVAN PAST. DON. GIDA SANAYİ VE TİCARET LTD. ŞTİ.",
+    "sector": "Gıda & Tarım"
+  },
+  {
+    "legacy_id": 41,
+    "company_name": "KİPAŞ HOLDİNG A.Ş.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 143,
+    "company_name": "KMG Enerji Ticaret A.Ş.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 102,
+    "company_name": "KYS Yemekçilik Lojistik Taşımacılık Gıda Hayvancılık San. ve Tic. Ltd.Şti.",
+    "sector": "Gıda & Tarım"
+  },
+  {
+    "legacy_id": 151,
+    "company_name": "Lion Enerji Solar Mühendislik San. ve Tic. Ltd. Şti.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 110,
+    "company_name": "Lizay Kuyumculuk A.Ş",
+    "sector": "Kuyumculuk"
+  },
+  {
+    "legacy_id": 43,
+    "company_name": "LUTUF MENSUCAT A.Ş",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 74,
+    "company_name": "MARAŞ METAL SAN. VE TİC. LTD.ŞTİ.",
+    "sector": "Metal & Mutfak Eşyası"
+  },
+  {
+    "legacy_id": 44,
+    "company_name": "MARFİ OTOMOTİV İNŞ.TAAHH. VE MÜH.HİZM. SAN. VE TİC. LTD. ŞTİ.",
+    "sector": "Otomotiv"
+  },
+  {
+    "legacy_id": 109,
+    "company_name": "Marge Kimya San. Tic. Ltd. Şti.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 45,
+    "company_name": "MARKASİ SİGORTA ARACILIK HİZ.LTD. ŞTİ.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 46,
+    "company_name": "MARTI EV GEREÇLERİ SAN.TİC.PAZ.İTH.İHR.LTD.ŞTİ.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 130,
+    "company_name": "Maşallah Day.Tük. Mam.Mob.Teks. San. ve Tic. Ltd.Şti.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 49,
+    "company_name": "MEFSAR SİGORTA ARACILIK HİZ. LTD. ŞTİ",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 92,
+    "company_name": "Metan Danışmanlık Enerji Tic. Ve San. A.Ş",
+    "sector": "Danışmanlık"
+  },
+  {
+    "legacy_id": 52,
+    "company_name": "MODENA MENSUCAT DOKUMA SAN. VE TİC. A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 53,
+    "company_name": "NEVRES TEKSTİL SAN. VE TİC. A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 54,
+    "company_name": "NİPAŞ TEKSTİL SANAYİ VE TİCARET A.Ş.",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 111,
+    "company_name": "Oğuz F. TORUN Mimarlık",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 119,
+    "company_name": "Özen Makina",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 93,
+    "company_name": "Özger Dinlenme ve Termal Tesisleri Ltd.Şti.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 87,
+    "company_name": "PARKON YAPI İNŞAAT EMLAK GIDA OTOMOTİV TURİZM SAN. VE TİC. LTD. ŞTİ.",
+    "sector": "İnşaat"
+  },
+  {
+    "legacy_id": 57,
+    "company_name": "RAMADA OTEL",
+    "sector": "Turizm & Otelcilik"
+  },
+  {
+    "legacy_id": 135,
+    "company_name": "Sandaloğlu Yapı",
+    "sector": "İnşaat"
+  },
+  {
+    "legacy_id": 58,
+    "company_name": "SARPEL OTOMOTİV İNŞ. TAAH. MÜH. HİZ. SAN. VE TİC. LTD. ŞTİ.",
+    "sector": "Otomotiv"
+  },
+  {
+    "legacy_id": 97,
+    "company_name": "Seba Pamuk Tekstil Ltd.Şti.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 106,
+    "company_name": "Set Platform Makine İnşaat Enerji Tekstil San. ve Tic. Ltd.Şti.",
+    "sector": "İnşaat"
+  },
+  {
+    "legacy_id": 70,
+    "company_name": "SEZAL SPOR KOMP.HAY.BAHÇ.TUR.İNŞ.LOK.VE PETR.ÜR.A.Ş.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 89,
+    "company_name": "SG PAMUK",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 114,
+    "company_name": "T-Tasarım Mimarlık Müh. Dek. İnş. Tic. Ve Paz. Ltd. Şti.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 139,
+    "company_name": "Tekno Pamuk Tekstil Gıda İnşaat San. ve Tic. A.Ş",
+    "sector": "İnşaat"
+  },
+  {
+    "legacy_id": 63,
+    "company_name": "TEMSAN MAKİNA VE TEKSTİL SAN. TİC. A.Ş",
+    "sector": "Tekstil"
+  },
+  {
+    "legacy_id": 115,
+    "company_name": "Toymar Otomotiv Petrol Tic. Paz. A.Ş.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 145,
+    "company_name": "Unigue Stil Bilgi İşlem Gıda Otomotiv Turizm Taşımacılık Elektronik Reklam İnşaat San.Tic.Ltd.Şti.",
+    "sector": "İnşaat"
+  },
+  {
+    "legacy_id": 66,
+    "company_name": "VEFA DAYANIKLI TÜKETİM MALLARI PAZARLAMA LTD. ŞTİ.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 108,
+    "company_name": "Yarncity Tekstil San. ve Tic. Ltd. Şti.",
+    "sector": "Sanayi & Ticaret"
+  },
+  {
+    "legacy_id": 67,
+    "company_name": "YAŞAR DONDURMA VE GIDA MADDELERİ A.Ş.",
+    "sector": "Gıda & Tarım"
+  },
+  {
+    "legacy_id": 69,
+    "company_name": "ZİRVE TEKSTİL SAN. VE TİC. A.Ş.",
+    "sector": "Tekstil"
+  }
+]

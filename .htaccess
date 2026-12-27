@@ -1,0 +1,20 @@
+# KASİAD Web Sitesi - Apache / cPanel Yapılandırması
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Hassas klasör ve dosyalara doğrudan erişimi engelle
+    RewriteRule ^storage/ - [F,L]
+    RewriteRule ^includes/ - [F,L]
+</IfModule>
+
+<FilesMatch "\.(sqlite|sqlite3|db|sql|json|log|env)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
