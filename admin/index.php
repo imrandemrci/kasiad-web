@@ -5,65 +5,131 @@ require_once __DIR__ . '/includes/layout.php';
 
 $pdo = db();
 $totalMembers = (int)$pdo->query('SELECT COUNT(*) FROM members WHERE is_active = 1')->fetchColumn();
-$totalPosts = (int)$pdo->query('SELECT COUNT(*) FROM posts')->fetchColumn();
+$totalSlides = (int)$pdo->query('SELECT COUNT(*) FROM hero_slides WHERE is_active = 1')->fetchColumn();
 $paidTotal = (float)$pdo->query("SELECT COALESCE(SUM(amount), 0) FROM payments WHERE status = 'paid'")->fetchColumn();
 $pendingAppsCount = (int)$pdo->query("SELECT COUNT(*) FROM membership_applications WHERE status = 'pending'")->fetchColumn();
 
-$recentPayments = $pdo->query('SELECT * FROM payments ORDER BY created_at DESC LIMIT 6')->fetchAll();
-$recentApps = $pdo->query('SELECT * FROM membership_applications ORDER BY created_at DESC LIMIT 5')->fetchAll();
+$recentPayments = $pdo->query('SELECT * FROM payments ORDER BY created_at DESC LIMIT 5')->fetchAll();
 $posMode = get_setting('vakifbank_mode', 'demo');
 
-admin_header('Genel Bakış', 'dashboard');
+admin_header('Başlangıç — Hızlı İşlemler', 'dashboard');
 ?>
 
-<div class="stats-row">
-    <div class="stat-box">
-        <div class="num"><?= $totalMembers ?></div>
-        <div class="lbl">Aktif Üye Firma</div>
-    </div>
-    <div class="stat-box">
-        <div class="num"><?= e(format_money($paidTotal)) ?></div>
-        <div class="lbl">Onaylanan Online Tahsilat</div>
-    </div>
-    <div class="stat-box">
-        <div class="num"><?= $pendingAppsCount ?></div>
-        <div class="lbl">Bekleyen Üyelik Başvurusu</div>
-    </div>
-    <div class="stat-box">
-        <div class="num"><?= $totalPosts ?></div>
-        <div class="lbl">Haber, Duyuru &amp; Etkinlik</div>
-    </div>
-</div>
+<p style="margin:0 0 20px; font-size:15px; color:var(--muted);">
+    Yapacağınız işi seçin. Sistem sizi doğrudan ilgili yönetim ekranına götürsün.
+</p>
 
-<div class="card" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px;">
-    <div>
-        <strong>VakıfBank Sanal POS Durumu:</strong>
-        <?php if ($posMode === 'live'): ?>
-            <span class="status-paid" style="margin-left:8px;">Canlı Mod (guvenliodeme.vakifbank.com.tr)</span>
-        <?php elseif ($posMode === 'test'): ?>
-            <span class="status-pending" style="margin-left:8px;">VakıfBank Test Ortamı (cptest)</span>
-        <?php else: ?>
-            <span class="status-pending" style="margin-left:8px;">Demo / Simülasyon Modu</span>
-        <?php endif; ?>
-    </div>
-    <a href="<?= e(url('admin/pos-ayarlari.php')) ?>" class="btn btn-secondary btn-sm">
-        <i class="fa-solid fa-gear"></i> POS Ayarlarını Düzenle
+<!-- Görev Odaklı 01..06 Hızlı İşlem Kartları -->
+<div class="task-cards-grid">
+    <a href="<?= e(url('admin/sayfalar.php')) ?>" class="task-card featured">
+        <div class="task-head">
+            <span class="task-num">01</span>
+            <div>
+                <div class="task-eyebrow">YAZI VE BAŞLIKLAR</div>
+                <h2 class="task-title">Bir sayfadaki yazıyı değiştir</h2>
+                <p class="task-desc">Tarihçe, Başkanın Mesajı, Vizyon, Tüzük ve proje sayfalarındaki metinleri düzenleyip yayınlayın.</p>
+            </div>
+        </div>
+        <span class="task-action">Sayfa seç →</span>
+    </a>
+
+    <a href="<?= e(url('admin/anasayfa-slider.php')) ?>" class="task-card">
+        <div class="task-head">
+            <span class="task-num">02</span>
+            <div>
+                <div class="task-eyebrow">ANA SAYFA (<?= $totalSlides ?> AKTİF SLAYT)</div>
+                <h2 class="task-title">Ana sayfa görselini değiştir</h2>
+                <p class="task-desc">Tam ekran slider fotoğraflarını, üst etiketleri, başlıkları ve her slayta özel iki butonu düzenleyin.</p>
+            </div>
+        </div>
+        <span class="task-action">Ana sayfayı düzenle →</span>
+    </a>
+
+    <a href="<?= e(url('admin/uyeler.php')) ?>" class="task-card">
+        <div class="task-head">
+            <span class="task-num">03</span>
+            <div>
+                <div class="task-eyebrow">ÜYE REHBERİ (<?= $totalMembers ?> FİRMA)</div>
+                <h2 class="task-title">Üye veya yönetici ekle</h2>
+                <p class="task-desc">Üye firma rehberini, kurumsal üyelik başvurularını<?= $pendingAppsCount > 0 ? " ({$pendingAppsCount} yeni)" : '' ?> ve yönetim kurulunu yönetin.</p>
+            </div>
+        </div>
+        <span class="task-action">Üyeleri aç →</span>
+    </a>
+
+    <a href="<?= e(url('admin/pos-ayarlari.php')) ?>" class="task-card">
+        <div class="task-head">
+            <span class="task-num">04</span>
+            <div>
+                <div class="task-eyebrow">AİDAT VE ÖDEME</div>
+                <h2 class="task-title">Yıllık aidat ve VakıfBank POS</h2>
+                <p class="task-desc">Varsayılan aidat tutarını değiştirin, VakıfBank POS şifrelerini girin ve gelen online tahsilatları izleyin.</p>
+            </div>
+        </div>
+        <span class="task-action">Ödeme ayarlarını aç →</span>
+    </a>
+
+    <a href="<?= e(url('admin/manset.php')) ?>" class="task-card">
+        <div class="task-head">
+            <span class="task-num">05</span>
+            <div>
+                <div class="task-eyebrow">HABER VE MANŞET (BASINDA KASİAD)</div>
+                <h2 class="task-title">Yeni manşet haberi ekle</h2>
+                <p class="task-desc">Basında çıkan KASİAD haberlerinin başlık, fotoğraf ve dış kaynak bağlantısını tek formda yayınlayın.</p>
+            </div>
+        </div>
+        <span class="task-action">Yeni manşet ekle →</span>
+    </a>
+
+    <a href="<?= e(url('admin/haberler.php')) ?>" class="task-card">
+        <div class="task-head">
+            <span class="task-num">06</span>
+            <div>
+                <div class="task-eyebrow">HABERLER VE DUYURULAR</div>
+                <h2 class="task-title">Yeni haber veya duyuru yaz</h2>
+                <p class="task-desc">Başlık, kapak fotoğrafı ve metni girip Haberler, Duyurular veya Etkinlikler sayfasında yayınlayın.</p>
+            </div>
+        </div>
+        <span class="task-action">Yeni haber ekle →</span>
     </a>
 </div>
 
-<div class="card">
-    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
-        <h3 style="margin:0;">Son Online Ödeme İşlemleri</h3>
-        <a href="<?= e(url('admin/odemeler.php')) ?>" class="btn btn-secondary btn-sm">Tümünü Gör</a>
+<!-- Daha Az Kullanılan Diğer Yönetim Araçları -->
+<div class="secondary-tools-bar">
+    <div>
+        <div style="font-size:10.5px; font-weight:700; letter-spacing:0.8px; text-transform:uppercase; color:var(--muted);">DAHA AZ KULLANILAN</div>
+        <div style="font-size:16px; font-weight:700; color:var(--navy); margin-top:2px;">Diğer yönetim araçları</div>
     </div>
+    <div class="pill-links">
+        <a href="<?= e(url('admin/odemeler.php')) ?>" class="pill-link">Gelen tahsilatlar (<?= e(format_money($paidTotal)) ?>)</a>
+        <a href="<?= e(url('admin/yonetim-kurulu.php')) ?>" class="pill-link">Yönetim kurulu &amp; komiteler</a>
+        <a href="<?= e(url('admin/menu-ayarlari.php')) ?>" class="pill-link">Menü ayarları</a>
+        <a href="<?= e(url('admin/mesajlar.php')) ?>" class="pill-link">İletişim mesajları</a>
+        <a href="<?= e(url('admin/ayarlar.php')) ?>" class="pill-link">Site &amp; şifre ayarları</a>
+    </div>
+</div>
+
+<!-- Son Online Tahsilatlar Özeti -->
+<div class="card">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+        <div>
+            <h3 style="margin:0;">Son Online Ödeme İşlemleri</h3>
+            <small style="color:var(--muted);">
+                VakıfBank POS Durumu:
+                <strong><?= $posMode === 'live' ? 'Canlı Ortam' : ($posMode === 'test' ? 'Test Ortamı' : 'Demo Simülasyon Modu') ?></strong>
+            </small>
+        </div>
+        <a href="<?= e(url('admin/odemeler.php')) ?>" class="btn btn-secondary btn-sm">Tüm Tahsilatları Gör</a>
+    </div>
+
     <?php if (empty($recentPayments)): ?>
-        <p style="color:var(--muted); margin:0;">Henüz kayıtlı bir ödeme işlemi yok.</p>
+        <p style="color:var(--muted); margin:0;">Henüz kayıtlı bir ödeme işlemi bulunmuyor.</p>
     <?php else: ?>
         <table>
             <thead>
                 <tr>
                     <th>Sipariş No</th>
-                    <th>Firma</th>
+                    <th>Üye Firma</th>
                     <th>Tür</th>
                     <th>Tutar</th>
                     <th>Durum</th>
@@ -87,39 +153,6 @@ admin_header('Genel Bakış', 'dashboard');
                             <?php endif; ?>
                         </td>
                         <td><?= e($p['created_at']) ?></td>
-                    </tr>
-                <?php endforeach; ?>
-            </tbody>
-        </table>
-    <?php endif; ?>
-</div>
-
-<div class="card">
-    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
-        <h3 style="margin:0;">Son Üyelik Ön Başvuruları</h3>
-        <a href="<?= e(url('admin/uyeler.php?tab=basvurular')) ?>" class="btn btn-secondary btn-sm">Başvuruları Yönet</a>
-    </div>
-    <?php if (empty($recentApps)): ?>
-        <p style="color:var(--muted); margin:0;">Henüz online üyelik ön başvurusu bulunmuyor.</p>
-    <?php else: ?>
-        <table>
-            <thead>
-                <tr>
-                    <th>Firma Ünvanı</th>
-                    <th>Yetkili</th>
-                    <th>Sektör</th>
-                    <th>Telefon</th>
-                    <th>Durum</th>
-                </tr>
-            </thead>
-            <tbody>
-                <?php foreach ($recentApps as $app): ?>
-                    <tr>
-                        <td><strong><?= e($app['company_name']) ?></strong></td>
-                        <td><?= e($app['representative_name']) ?></td>
-                        <td><?= e($app['sector']) ?></td>
-                        <td><?= e($app['phone']) ?></td>
-                        <td><?= e($app['status']) ?></td>
                     </tr>
                 <?php endforeach; ?>
             </tbody>

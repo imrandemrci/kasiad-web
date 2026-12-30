@@ -19,6 +19,11 @@ $messages = $pdo->query('SELECT * FROM contact_messages ORDER BY created_at DESC
 admin_header('İletişim Mesajları', 'mesajlar');
 ?>
 
+<div class="sub-tabs">
+    <a href="<?= e(url('admin/ayarlar.php')) ?>" class="btn btn-secondary">Site Bilgileri &amp; Şifre</a>
+    <a href="<?= e(url('admin/mesajlar.php')) ?>" class="btn btn-primary">İletişim Mesajları</a>
+</div>
+
 <div class="card">
     <h3 style="margin-top:0;">Gelen İletişim Formu Mesajları (<?= count($messages) ?>)</h3>
     <?php if (empty($messages)): ?>

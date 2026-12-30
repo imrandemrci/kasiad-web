@@ -94,7 +94,7 @@ include __DIR__ . '/includes/header.php';
                     <p>Seçilen kriterlere uygun kayıt bulunamadı.</p>
                 </div>
             <?php else: ?>
-                <div class="posts-grid" style="grid-template-columns: repeat(2, 1fr);">
+                <div class="posts-grid cols-2">
                     <?php foreach ($posts as $post): ?>
                         <article class="post-card">
                             <a href="<?= e(url('haber-detay.php?slug=' . $post['slug'])) ?>" class="post-thumb">

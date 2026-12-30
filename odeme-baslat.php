@@ -17,12 +17,21 @@ if (!verify_csrf()) {
     redirect('aidat.php');
 }
 
+// Honeypot bot kontrolü
+if (!empty($_POST['website'])) {
+    redirect('aidat.php');
+}
+
 $companyName = trim((string)($_POST['company_name'] ?? ''));
 $payerName = trim((string)($_POST['payer_name'] ?? ''));
 $paymentType = trim((string)($_POST['payment_type'] ?? 'Üyelik Aidatı'));
 $email = trim((string)($_POST['email'] ?? ''));
 $phone = trim((string)($_POST['phone'] ?? ''));
+$memberNumber = trim((string)($_POST['member_number'] ?? ''));
 $periodNote = trim((string)($_POST['period_note'] ?? ''));
+if ($memberNumber !== '') {
+    $periodNote = trim($periodNote . ' [Üye No: ' . $memberNumber . ']');
+}
 $amountRaw = str_replace(',', '.', trim((string)($_POST['amount'] ?? '0')));
 $amount = round((float)$amountRaw, 2);
 
@@ -54,11 +63,12 @@ $orderId = 'KSD' . date('YmdHis') . random_int(100, 999);
 $pos = new VakifBankPos();
 $ip = $_SERVER['REMOTE_ADDR'] ?? '127.0.0.1';
 
-// Önce veritabanına "pending" olarak kaydet
+// Önce veritabanına "pending" olarak kaydet (İstanbul saatiyle)
+$now = date('Y-m-d H:i:s');
 $insert = $pdo->prepare(
     'INSERT INTO payments
-     (order_id, member_id, company_name, payer_name, email, phone, payment_type, period_note, amount, currency_code, bank_mode, status, ip_address)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, "949", ?, "pending", ?)'
+     (order_id, member_id, company_name, payer_name, email, phone, payment_type, period_note, amount, currency_code, bank_mode, status, ip_address, created_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, "949", ?, "pending", ?, ?)'
 );
 $insert->execute([
     $orderId,
@@ -72,6 +82,7 @@ $insert->execute([
     $amount,
     $pos->getMode(),
     $ip,
+    $now,
 ]);
 
 $successUrl = url('odeme-sonuc.php?order=' . urlencode($orderId) . '&cb=success');

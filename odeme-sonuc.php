@@ -31,13 +31,14 @@ if ($payment['status'] === 'pending' && ($_SERVER['REQUEST_METHOD'] === 'POST' |
     if ($verification['paid']) {
         $upd = $pdo->prepare(
             'UPDATE payments
-             SET status = "paid", bank_result_code = ?, bank_result_message = ?, bank_auth_code = ?, paid_at = CURRENT_TIMESTAMP
+             SET status = "paid", bank_result_code = ?, bank_result_message = ?, bank_auth_code = ?, paid_at = ?
              WHERE id = ?'
         );
         $upd->execute([
             $verification['result_code'],
             $verification['message'],
             $verification['auth_code'],
+            date('Y-m-d H:i:s'),
             $payment['id'],
         ]);
     } else {

@@ -10,7 +10,10 @@ $pos = new VakifBankPos();
 // Datalist için üye firma listesi
 $memberCompanies = $pdo->query('SELECT company_name FROM members WHERE is_active = 1 ORDER BY company_name ASC')->fetchAll(PDO::FETCH_COLUMN);
 
-$defaultAmount = $member ? (string)($member['annual_dues'] ?? get_setting('default_annual_dues', '15000.00')) : get_setting('default_annual_dues', '15000.00');
+$rawDefaultDues = $member && (float)($member['annual_dues'] ?? 0) > 0
+    ? (float)$member['annual_dues']
+    : (float)get_setting('default_annual_dues', '');
+$defaultAmount = $rawDefaultDues > 0 ? number_format($rawDefaultDues, 2, '.', '') : '';
 $flashAlert = flash('payment_error');
 
 $pageTitle = 'Online Aidat ve Katkı Ödeme';
@@ -32,7 +35,7 @@ include __DIR__ . '/includes/header.php';
 </div>
 
 <section class="section">
-    <div class="container" style="display:grid; grid-template-columns: 1.25fr 0.9fr; gap:32px; align-items:start;">
+    <div class="container split-grid payment-layout">
         <div class="content-card">
             <h2 style="margin-top:0; font-size:22px; color:var(--kasiad-navy);">Üyelik Aidatı &amp; Online Ödeme Formu</h2>
             <p style="font-size:13.5px; color:var(--kasiad-muted); margin-bottom:22px;">
@@ -52,6 +55,11 @@ include __DIR__ . '/includes/header.php';
 
             <form method="post" action="<?= e(url('odeme-baslat.php')) ?>">
                 <?= csrf_field() ?>
+                <!-- Bot koruması (honeypot) -->
+                <div style="position:absolute; left:-9999px;" aria-hidden="true">
+                    <label for="payment_website">Web sitesi</label>
+                    <input type="text" id="payment_website" name="website" tabindex="-1" autocomplete="off">
+                </div>
                 <div class="form-grid">
                     <div class="form-group full">
                         <label class="form-label">Üye Firma Ünvanı *</label>
@@ -114,8 +122,9 @@ include __DIR__ . '/includes/header.php';
                     </div>
 
                     <div class="form-group">
-                        <label class="form-label">Ödenecek Tutar (TL) *</label>
+                        <label class="form-label" for="payment_amount">Ödenecek Tutar (TL) *</label>
                         <input
+                            id="payment_amount"
                             type="number"
                             name="amount"
                             step="0.01"
@@ -124,17 +133,35 @@ include __DIR__ . '/includes/header.php';
                             class="form-control"
                             required
                             value="<?= e($defaultAmount) ?>"
-                            placeholder="Örn: 15000.00">
+                            placeholder="Ödenecek tutarı yazın">
                     </div>
 
                     <div class="form-group">
-                        <label class="form-label">Dönem / Açıklama</label>
+                        <label class="form-label" for="payment_period_note">Dönem / Açıklama</label>
                         <input
+                            id="payment_period_note"
                             type="text"
                             name="period_note"
                             class="form-control"
                             value="<?= date('Y') ?> Yılı Üyelik Aidatı"
                             placeholder="Örn: 2026 Yılı Aidat Ödemesi">
+                    </div>
+
+                    <div class="form-group full">
+                        <label class="form-label" for="payment_member_no">Üye Numarası (Varsa)</label>
+                        <input
+                            id="payment_member_no"
+                            type="text"
+                            name="member_number"
+                            class="form-control"
+                            placeholder="Örn: KSD-0042">
+                    </div>
+
+                    <div class="form-group full">
+                        <label style="display:flex; align-items:flex-start; gap:10px; font-size:13px; color:var(--kasiad-muted); cursor:pointer;">
+                            <input type="checkbox" name="consent" value="1" required style="margin-top:3px;">
+                            <span>Girilen bilgilerin doğruluğunu ve ödemenin VakıfBank 3D Secure Güvenli Ortak Ödeme sayfası üzerinden tek çekim olarak gerçekleştirileceğini onaylıyorum.</span>
+                        </label>
                     </div>
                 </div>
 

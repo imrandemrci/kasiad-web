@@ -64,6 +64,12 @@ $items = $pdo->query('SELECT * FROM board_members ORDER BY group_slug ASC, sort_
 admin_header('Yönetim Kurulu ve Çalışma Grupları', 'yonetim');
 ?>
 
+<div class="sub-tabs">
+    <a href="<?= e(url('admin/uyeler.php?tab=uyeler')) ?>" class="btn btn-secondary">Üye Firmalar</a>
+    <a href="<?= e(url('admin/uyeler.php?tab=basvurular')) ?>" class="btn btn-secondary">Üyelik Ön Başvuruları</a>
+    <a href="<?= e(url('admin/yonetim-kurulu.php')) ?>" class="btn btn-primary">Yönetim Kurulu &amp; Çalışma Grupları</a>
+</div>
+
 <?php if ($alert): ?>
     <div class="alert alert-<?= e($alert['type']) ?>"><?= e($alert['msg']) ?></div>
 <?php endif; ?>

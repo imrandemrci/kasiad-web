@@ -68,7 +68,7 @@ include __DIR__ . '/includes/header.php';
 </div>
 
 <section class="section">
-    <div class="container" style="display:grid; grid-template-columns: 0.95fr 1.25fr; gap:32px; align-items:start;">
+    <div class="container split-grid application-layout">
         <div class="content-card prose">
             <h3 style="margin-top:0;">Üyelik Süreci</h3>
             <?= $howToContent ?>

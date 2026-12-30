@@ -10,18 +10,18 @@ function seed_initial_data(PDO $pdo): void
     // 1. Temel Site ve VakıfBank Sanal POS Ayarları
     $defaultSettings = [
         'site_installed' => '1',
-        'site_title' => 'KASİAD - Kahramanmaraş Sanayici ve İşinsanları Derneği',
+        'site_title' => 'KASİAD - Kahramanmaraş Sanayici ve İş İnsanları Derneği',
         'site_short_title' => 'KASİAD',
-        'site_description' => 'Kahramanmaraş Sanayici ve İşinsanları Derneği resmi web sitesi. 1998\'den bu yana üretim ve proje odaklı sivil toplum kuruluşu.',
+        'site_description' => 'Kahramanmaraş Sanayici ve İş İnsanları Derneği (KASİAD) resmi web sitesi. 1998\'den bu yana üretim ve proje odaklı sivil toplum kuruluşu.',
         'contact_address' => 'Bahçelievler Mah. 100. Yıl Cad. No:19 Dulkadiroğlu / Kahramanmaraş',
         'contact_phone' => '+90 344 232 16 02',
         'contact_fax' => '+90 344 232 16 03',
         'contact_email' => 'info@kasiad.org.tr',
-        'social_linkedin' => 'https://linkedin.com/in/46kasiad',
+        'social_linkedin' => 'https://tr.linkedin.com/company/kasiad-kahramanmara%C5%9F',
         'social_twitter' => 'https://twitter.com/46kasiad',
         'social_instagram' => 'https://instagram.com/46kasiad',
         'social_youtube' => 'https://www.youtube.com/channel/UC4kWey_CEGELAs74iiLYfVA',
-        'default_annual_dues' => '15000.00',
+        'default_annual_dues' => '',
         'bank_iban_info' => 'VakıfBank Kahramanmaraş Ticari Şube - Kahramanmaraş Sanayici ve İşinsanları Derneği',
 
         // VakıfBank Güvenli Ortak Ödeme (CommonPayment/SecurePayment?PTKN=...) Ayarları
@@ -297,10 +297,18 @@ function seed_initial_data(PDO $pdo): void
         ['yonetim-kurulu', 'Yönetim Kurulu', 'Veysel Onur Kaynar', 'Yönetim Kurulu Üyesi', 'KASİAD Yönetim Kurulu', 14],
         ['yonetim-kurulu', 'Yönetim Kurulu', 'Alperen Balsuyu', 'Yönetim Kurulu Üyesi', 'KASİAD Yönetim Kurulu', 15],
 
-        ['danisma-kurulu', 'Danışma Kurulu', 'Yüksek Danışma Kurulu Başkanlığı', 'Danışma Kurulu', 'Önceki Dönem Başkanları ve Kıdemli Sanayiciler', 1],
+        ['danisma-kurulu', 'Danışma Kurulu', 'Ashabil Tanrıverdi', 'Danışma Kurulu Üyesi', '', 1],
+        ['danisma-kurulu', 'Danışma Kurulu', 'Alişan Arıkan', 'Danışma Kurulu Üyesi', '', 2],
+        ['danisma-kurulu', 'Danışma Kurulu', 'Mahmut Arıkan', 'Danışma Kurulu Üyesi', '', 3],
+        ['danisma-kurulu', 'Danışma Kurulu', 'Atila Kanbur', 'Danışma Kurulu Üyesi', '', 4],
+        ['danisma-kurulu', 'Danışma Kurulu', 'Kemal Karaküçük', 'Danışma Kurulu Üyesi', '', 5],
         ['genc-kasiad', 'Genç KASİAD', 'Genç KASİAD Kurulu', 'Genç Girişimciler ve Yeni Nesil Sanayiciler', 'KASİAD Gençlik Yapılanması', 1],
-        ['denetleme-kurulu', 'Denetleme Kurulu', 'Denetleme Kurulu Üyeleri', 'Denetleme Kurulu', 'KASİAD Mali ve İdari Denetim Organı', 1],
-        ['disiplin-kurulu', 'Disiplin Kurulu', 'Disiplin Kurulu Üyeleri', 'Disiplin Kurulu', 'KASİAD Etik ve Disiplin Organı', 1],
+        ['denetleme-kurulu', 'Denetleme Kurulu', 'Ahmet Balsuyu', 'Denetleme Kurulu Üyesi', '', 1],
+        ['denetleme-kurulu', 'Denetleme Kurulu', 'Ali Rıza Zabun', 'Denetleme Kurulu Üyesi', '', 2],
+        ['denetleme-kurulu', 'Denetleme Kurulu', 'Yavuz Karaçay', 'Denetleme Kurulu Üyesi', '', 3],
+        ['disiplin-kurulu', 'Disiplin Kurulu', 'Hüseyin Nohutlu', 'Disiplin Kurulu Üyesi', '', 1],
+        ['disiplin-kurulu', 'Disiplin Kurulu', 'Hüseyin Özdal', 'Disiplin Kurulu Üyesi', '', 2],
+        ['disiplin-kurulu', 'Disiplin Kurulu', 'Ali Onur Parlakyiğit', 'Disiplin Kurulu Üyesi', '', 3],
 
         ['calisma-gruplari', 'Çalışma Grupları', 'Dijital Dönüşüm Çalışma Grubu', 'Teknoloji, Endüstri 4.0 ve Dijitalleşme', 'KASİAD Çalışma Grubu', 1],
         ['calisma-gruplari', 'Çalışma Grupları', 'Ekonomi ve Finans Çalışma Grubu', 'Makroekonomi, Teşvikler ve Finansmana Erişim', 'KASİAD Çalışma Grubu', 2],
@@ -408,8 +416,8 @@ function seed_initial_data(PDO $pdo): void
     // 6. Gerçek 106 KASİAD Üye Firmasını Yükle (storage/seed_members.json)
     $seedFile = ROOT_PATH . '/storage/seed_members.json';
     $stmtMember = $pdo->prepare(
-        'INSERT INTO members (legacy_id, company_name, representative_name, sector, email, phone, password_hash, annual_dues, is_active)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, 1)'
+        'INSERT INTO members (legacy_id, company_name, representative_name, sector, email, phone, logo, password_hash, annual_dues, is_active)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 1)'
     );
 
     // İlk olarak örnek giriş yapılabilir Üye Portal hesabı ekle (veya ilk üyeye bağla)
@@ -429,8 +437,9 @@ function seed_initial_data(PDO $pdo): void
                     $m['sector'] ?? 'Sanayi & Ticaret',
                     $email,
                     null,
+                    !empty($m['logo']) ? $m['logo'] : null,
                     $hash,
-                    15000.00,
+                    0.00,
                 ]);
             }
         }
@@ -442,8 +451,260 @@ function seed_initial_data(PDO $pdo): void
             'Tekstil',
             'uye@kasiad.org.tr',
             '+90 344 232 16 02',
+            null,
             $demoPass,
-            15000.00,
+            0.00,
         ]);
+    }
+}
+
+function seed_v2_upgrade(PDO $pdo): void
+{
+    // 1. İsimlendirme standardını güncelle ("Kahramanmaraş Sanayici ve İş İnsanları Derneği")
+    $pdo->prepare("UPDATE settings SET setting_value = ? WHERE setting_key = 'site_title'")
+        ->execute(['KASİAD - Kahramanmaraş Sanayici ve İş İnsanları Derneği']);
+    $pdo->prepare("UPDATE settings SET setting_value = ? WHERE setting_key = 'site_description'")
+        ->execute(['Kahramanmaraş Sanayici ve İş İnsanları Derneği (KASİAD) resmi web sitesi. 1998\'den bu yana üretim ve proje odaklı sivil toplum kuruluşu.']);
+
+    // 2. Tam Ekran Ana Sayfa Slider Kayıtları (Her slayta özel anlamlı butonlar)
+    $slideCount = (int)$pdo->query('SELECT COUNT(*) FROM hero_slides')->fetchColumn();
+    if ($slideCount === 0) {
+        $slides = [
+            [
+                'KAHRAMANMARAŞ · TÜRKİYE',
+                'KASİAD Şirketler Ligi’nde Şampiyon Sezal Spor',
+                'Kahramanmaraş’ta sporun birleştirici gücü sahaya yansıdı; centilmenlik ve dayanışma içinde tamamlanan turnuvada şampiyonluk kupasını Sezal Spor kaldırdı.',
+                'assets/images/news/slider-sezal.jpg',
+                'Haberi İncele',
+                'haber-detay.php?slug=kasiad-sirketler-liginde-sampiyon-sezal-spor',
+                'Projelerimiz',
+                'projeler.php',
+                1,
+            ],
+            [
+                'KAHRAMANMARAŞ · TÜRKİYE',
+                '5. KASİAD Ödül Gecesi’nde Başarı Hikâyeleri Taçlandı',
+                'İş, kamu, akademi ve sanat dünyasını bir araya getiren 5. KASİAD Ödül Gecesi’nde Kahramanmaraş’ın değer üreten kurum ve temsilcileri ödüllendirildi.',
+                'assets/images/news/slider-odul.jpg',
+                'Üyelerimizi Tanıyın',
+                'uyeler.php',
+                'Başkanın Mesajı',
+                'sayfa.php?slug=baskanin-mesaji',
+                2,
+            ],
+            [
+                'GELECEK · İNOVASYON',
+                'Kahramanmaraş’ın Geleceğine Yatırım',
+                'Genç girişimcileri, kadınların iş dünyasındaki etkinliğini, sürdürülebilir üretimi ve eğitim odaklı projeleri ortak akılla destekliyoruz.',
+                'assets/images/news/slider-gelecek.jpg',
+                'Faaliyetlerimiz',
+                'projeler.php',
+                'İletişime Geçin',
+                'iletisim.php',
+                3,
+            ],
+        ];
+        $stSlide = $pdo->prepare(
+            'INSERT INTO hero_slides (eyebrow, title, summary, image, btn1_label, btn1_url, btn2_label, btn2_url, sort_order, is_active)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 1)'
+        );
+        foreach ($slides as $s) {
+            $stSlide->execute($s);
+        }
+    }
+
+    // 3. Basında KASİAD (Manşet) Kayıtları
+    $pressCount = (int)$pdo->query('SELECT COUNT(*) FROM press_items')->fetchColumn();
+    if ($pressCount === 0) {
+        $pressFile = ROOT_PATH . '/storage/live_press.json';
+        if (is_file($pressFile)) {
+            $pressList = json_decode((string)file_get_contents($pressFile), true);
+            if (is_array($pressList)) {
+                $stPress = $pdo->prepare(
+                    'INSERT INTO press_items (source_name, published_date, title, summary, external_url, image, sort_order, is_active)
+                     VALUES (?, ?, ?, ?, ?, ?, ?, 1)'
+                );
+                foreach ($pressList as $idx => $item) {
+                    $stPress->execute([
+                        $item['source'] ?? 'Basın',
+                        $item['date'] ?? '',
+                        $item['title'] ?? '',
+                        $item['summary'] ?? '',
+                        $item['url'] ?? '#',
+                        $item['image'] ?? null,
+                        $idx + 1,
+                    ]);
+                }
+            }
+        }
+    }
+
+    // 4. Üst Menü Öğeleri (Admin -> Menü Ayarlarından yönetilebilir)
+    $menuCount = (int)$pdo->query('SELECT COUNT(*) FROM menu_items')->fetchColumn();
+    if ($menuCount === 0) {
+        $menus = [
+            ['kurumsal', 'KURUMSAL', 'sayfa.php?slug=tarihce', 1, 1],
+            ['uyeler', 'ÜYELER', 'uyeler.php', 2, 1],
+            ['faaliyetler', 'FAALİYETLER', 'projeler.php', 3, 1],
+            ['medya', 'MEDYA', 'haberler.php', 4, 1],
+            ['kahramanmaras', 'KAHRAMANMARAŞ', 'sayfa.php?slug=yerel-perspektif', 5, 0],
+            ['manifesto', 'MANİFESTO', 'sayfa.php?slug=manifesto', 6, 0],
+            ['iletisim', 'İLETİŞİM', 'iletisim.php', 7, 1],
+        ];
+        $stMenu = $pdo->prepare('INSERT INTO menu_items (menu_key, label, url, sort_order, is_visible) VALUES (?, ?, ?, ?, ?)');
+        foreach ($menus as $m) {
+            $stMenu->execute($m);
+        }
+    }
+
+    // 5. Yönetim Kurulu Fotoğrafları ve 16. Genel Kurul (13 Mayıs 2026 · 2026-2029) Bilgileri
+    $boardPhotos = [
+        1 => ['İsmail Dinçer', 'Yönetim Kurulu Başkanı', 'assets/images/board/ismail-dincer-web.jpg', '16. Olağan Genel Kurul · 2026–2029 Dönemi'],
+        2 => ['İsmail Kurtul', 'Başkan Yardımcısı', 'assets/images/board/ismail-kurtul-v2.jpg', 'KASİAD Yönetim Kurulu'],
+        3 => ['Saadet Kübra Tanrıverdi', 'Başkan Yardımcısı', 'assets/images/board/kubra-sirikci-tanriverdi.jpg', 'KASİAD Yönetim Kurulu'],
+        4 => ['İsmail Nohutlu', 'Yönetim Kurulu Üyesi', 'assets/images/board/ismail-nohutlu.jpg', 'KASİAD Yönetim Kurulu'],
+        5 => ['Çağatay Emirmahmutoğlu', 'Yönetim Kurulu Üyesi', 'assets/images/board/cagatay-emirmahmutoglu.jpg', 'KASİAD Yönetim Kurulu'],
+        6 => ['Abdullah Demir', 'Yönetim Kurulu Üyesi', 'assets/images/board/abdullah-demir.jpg', 'KASİAD Yönetim Kurulu'],
+        7 => ['Merve Bayazıt Çelebi', 'Yönetim Kurulu Üyesi', 'assets/images/board/merve-bayazit-celebi.jpg', 'KASİAD Yönetim Kurulu'],
+        8 => ['Emre Sezal', 'Yönetim Kurulu Üyesi', null, 'KASİAD Yönetim Kurulu'],
+        9 => ['Ertuğrul Kazancı', 'Yönetim Kurulu Üyesi', 'assets/images/board/ertugrul-kazanci.jpg', 'KASİAD Yönetim Kurulu'],
+        10 => ['Melih Hüsnü Öksüz', 'Yönetim Kurulu Üyesi', 'assets/images/board/melih-oksuz.jpg', 'KASİAD Yönetim Kurulu'],
+        11 => ['Hacı Mustafa Sağ', 'Yönetim Kurulu Üyesi', 'assets/images/board/haci-mustafa-sag.jpg', 'KASİAD Yönetim Kurulu'],
+        12 => ['Sevde Tanrıverdi Doğan', 'Yönetim Kurulu Üyesi', 'assets/images/board/sevde-tanriverdi-dogan.jpg', 'KASİAD Yönetim Kurulu'],
+        13 => ['Ebrar Akkaya', 'Yönetim Kurulu Üyesi', 'assets/images/board/ebrar-akkaya.jpg', 'KASİAD Yönetim Kurulu'],
+        14 => ['Veysel Onur Kaynar', 'Yönetim Kurulu Üyesi', 'assets/images/board/veysel-onur-kaynar.jpg', 'KASİAD Yönetim Kurulu'],
+        15 => ['Alperen Balsuyu', 'Yönetim Kurulu Üyesi', 'assets/images/board/alperen-balsuyu.jpg', 'KASİAD Yönetim Kurulu'],
+    ];
+    $stUpdBoard = $pdo->prepare(
+        "UPDATE board_members SET full_name = ?, role_title = ?, photo = COALESCE(photo, ?), company_name = ?
+         WHERE group_slug = 'yonetim-kurulu' AND sort_order = ?"
+    );
+    foreach ($boardPhotos as $order => $bp) {
+        $stUpdBoard->execute([$bp[0], $bp[1], $bp[2], $bp[3], $order]);
+    }
+
+    // 6. Başkanın Mesajı Sayfası (Taze kurulumlarda da otomatik bulunsun)
+    $chkBm = $pdo->prepare("SELECT COUNT(*) FROM pages WHERE slug = 'baskanin-mesaji'");
+    $chkBm->execute();
+    if ((int)$chkBm->fetchColumn() === 0) {
+        $bmHtml = '<div style="display:flex; gap:24px; align-items:center; flex-wrap:wrap; margin-bottom:24px; padding-bottom:20px; border-bottom:1px solid var(--kasiad-border);">'
+            . '<img src="assets/images/board/ismail-dincer-web.jpg" alt="İsmail Dinçer - KASİAD Yönetim Kurulu Başkanı" style="width:170px; height:170px; object-fit:cover; border-radius:6px; border:1px solid var(--kasiad-border);">'
+            . '<div><h3 style="margin:0 0 6px;">İsmail Dinçer</h3><div style="color:var(--kasiad-red); font-weight:600;">KASİAD Yönetim Kurulu Başkanı</div><div style="font-size:13px; color:var(--kasiad-muted); margin-top:4px;">16. Olağan Genel Kurul · 2026–2029 Dönemi</div></div>'
+            . '</div>'
+            . '<p>Değerli İş İnsanlarımız, Kıymetli Üyelerimiz ve Saygıdeğer Ziyaretçilerimiz,</p>'
+            . '<p>Kahramanmaraş, köklü sanayi geçmişi, güçlü girişimcilik ruhu ve üretken insan kaynağıyla ülkemizin ekonomik kalkınmasında önemli bir yere sahiptir. Bizler de Kahramanmaraş Sanayici ve İş İnsanları Derneği (KASİAD) olarak bu güçlü mirası geleceğe taşımak, şehrimizin ekonomik ve sosyal gelişimine katkı sunmak amacıyla çalışmalarımızı kararlılıkla sürdürüyoruz.</p>'
+            . '<p>KASİAD olarak temel hedefimiz; iş dünyamız arasında dayanışmayı güçlendirmek, ortak aklı ve iş birliği kültürünü geliştirmek, üyelerimizin ulusal ve uluslararası alanda rekabet gücünü artıracak çalışmalara öncülük etmektir.</p>'
+            . '<p>Özellikle genç girişimcilerimizin desteklenmesini, kadınların iş dünyasındaki etkinliğinin artırılmasını, eğitim ve inovasyon odaklı projelerin yaygınlaştırılmasını geleceğimiz adına büyük bir sorumluluk olarak görüyoruz.</p>';
+        $pdo->prepare(
+            "INSERT INTO pages (slug, section, title, subtitle, content, sort_order)
+             VALUES ('baskanin-mesaji', 'kurumsal', 'Başkanın Mesajı', 'Birlikte üreten, birlikte güçlenen bir Kahramanmaraş için', ?, 2)"
+        )->execute([$bmHtml]);
+    }
+
+    // 7. Güncel 2026 Haberleri ve Görselleri (Taze kurulumlarda da hazır olsun)
+    $extraPosts = [
+        [
+            'haberler',
+            'KASİAD Şirketler Ligi’nde Şampiyon Sezal Spor',
+            'kasiad-sirketler-liginde-sampiyon-sezal-spor',
+            'Kahramanmaraş’ta sporun birleştirici gücü sahaya yansıdı; KASİAD Şirketler Ligi finalinde şampiyonluk kupasını Sezal Spor kaldırdı.',
+            '<p>Kahramanmaraş iş dünyasının dayanışma ve dostluk ruhunu yeşil sahalara taşıyan <strong>KASİAD Şirketler Ligi</strong>, büyük bir heyecan ve centilmenlik içinde tamamlandı.</p><p>Final karşılaşmasının ardından şampiyonluk kupasını kazanan <strong>Sezal Spor</strong>’u ve turnuvaya katılan tüm üye firma takımlarımızı kutluyoruz.</p>',
+            'assets/images/news/slider-sezal.jpg',
+            1,
+            '2026-12-25 11:00:00',
+        ],
+        [
+            'haberler',
+            'Kahramanmaraş’ın Değerleri 5. KASİAD Ödül Gecesi’nde Taçlandı',
+            '5-kasiad-odul-gecesi',
+            'İş, kamu, akademi ve sanat dünyasını bir araya getiren 5. KASİAD Ödül Gecesi’nde şehrin başarı hikâyeleri ödüllendirildi.',
+            '<p>Kahramanmaraş’ın üretim, ihracat, istihdam, kültür ve sosyal sorumluluk alanlarında değer üreten kişi ve kurumları <strong>5. KASİAD Ödül Gecesi</strong>’nde bir araya geldi.</p><p>Yönetim Kurulu Başkanımız İsmail Dinçer, ödül gecesinde yaptığı konuşmada ortak akıl ve dayanışma vurgusu yaparak şehrimize katkı sağlayan tüm paydaşlara teşekkür etti.</p>',
+            'assets/images/news/slider-odul.jpg',
+            1,
+            '2026-10-21 20:00:00',
+        ],
+    ];
+    $chkPost = $pdo->prepare('SELECT COUNT(*) FROM posts WHERE slug = ?');
+    $insPost = $pdo->prepare(
+        'INSERT INTO posts (category, title, slug, summary, content, image, is_slider, is_published, published_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?, 1, ?)'
+    );
+    foreach ($extraPosts as $ep) {
+        $chkPost->execute([$ep[2]]);
+        if ((int)$chkPost->fetchColumn() === 0) {
+            $insPost->execute($ep);
+        }
+    }
+    $pdo->exec("UPDATE posts SET image = 'assets/images/news/hakkimizda-ofis.jpg', title = '16. Olağan Genel Kurul Toplantısı Gerçekleştirildi (2026–2029 Dönemi)' WHERE slug = 'kasiad-genel-kurul-toplantisi-gerceklestirildi'");
+    $pdo->exec("UPDATE posts SET image = 'assets/images/news/haber-odul.jpg' WHERE slug = 'iso-500-listesinde-kasiad-uyelerinden-buyuk-basari' AND (image IS NULL OR image = '')");
+    $pdo->exec("UPDATE posts SET image = 'assets/images/news/dis-ticaret.jpg' WHERE slug = 'yeni-kahramanmaras-vizyonu-ve-sanayide-donusum' AND (image IS NULL OR image = '')");
+
+    // 8. Canlı kasiad.org.tr senkronizasyon verisi varsa (live_sync_data.json) birebir yükle
+    $liveSyncFile = ROOT_PATH . '/storage/live_sync_data.json';
+    if (is_file($liveSyncFile)) {
+        $liveData = json_decode((string)file_get_contents($liveSyncFile), true);
+        if (is_array($liveData)) {
+            if (!empty($liveData['slides']) && is_array($liveData['slides'])) {
+                $pdo->exec('DELETE FROM hero_slides');
+                $stS = $pdo->prepare(
+                    'INSERT INTO hero_slides (eyebrow, title, summary, image, btn1_label, btn1_url, btn2_label, btn2_url, sort_order, is_active)
+                     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 1)'
+                );
+                foreach ($liveData['slides'] as $sl) {
+                    $stS->execute([
+                        $sl['eyebrow'] ?? '',
+                        $sl['title'] ?? '',
+                        $sl['summary'] ?? '',
+                        $sl['image'] ?? null,
+                        $sl['btn1_label'] ?? '',
+                        $sl['btn1_url'] ?? '',
+                        $sl['btn2_label'] ?? '',
+                        $sl['btn2_url'] ?? '',
+                        (int)($sl['sort_order'] ?? 1),
+                    ]);
+                }
+            }
+            if (!empty($liveData['posts']) && is_array($liveData['posts'])) {
+                $pdo->exec('DELETE FROM posts');
+                $stP = $pdo->prepare(
+                    'INSERT INTO posts (category, title, slug, summary, content, image, is_slider, is_published, published_at)
+                     VALUES (?, ?, ?, ?, ?, ?, 0, 1, ?)'
+                );
+                foreach ($liveData['posts'] as $po) {
+                    $stP->execute([
+                        $po['category'] ?? 'haberler',
+                        $po['title'] ?? '',
+                        $po['slug'] ?? slugify((string)($po['title'] ?? '')),
+                        $po['summary'] ?? '',
+                        $po['content'] ?? '',
+                        $po['image'] ?? null,
+                        $po['published_at'] ?? date('Y-m-d H:i:s'),
+                    ]);
+                }
+            }
+            if (!empty($liveData['board']) && is_array($liveData['board'])) {
+                $stB = $pdo->prepare(
+                    "UPDATE board_members SET full_name = ?, role_title = ?, photo = ?
+                     WHERE group_slug = 'yonetim-kurulu' AND sort_order = ?"
+                );
+                foreach ($liveData['board'] as $bo) {
+                    $stB->execute([
+                        $bo['full_name'] ?? '',
+                        $bo['role_title'] ?? '',
+                        $bo['photo'] ?? null,
+                        (int)($bo['sort_order'] ?? 1),
+                    ]);
+                }
+            }
+        }
+    }
+
+    // Şema versiyonunu 2 olarak işaretle
+    $chkVer = $pdo->prepare("SELECT COUNT(*) FROM settings WHERE setting_key = 'schema_version'");
+    $chkVer->execute();
+    if ((int)$chkVer->fetchColumn() > 0) {
+        $pdo->exec("UPDATE settings SET setting_value = '2' WHERE setting_key = 'schema_version'");
+    } else {
+        $pdo->exec("INSERT INTO settings (setting_key, setting_value) VALUES ('schema_version', '2')");
     }
 }

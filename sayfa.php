@@ -83,15 +83,6 @@ include __DIR__ . '/includes/header.php';
                 </ul>
             </div>
 
-            <div class="sidebar-card" style="background:#141926; color:#fff; border-color:#141926;">
-                <h3 class="sidebar-title" style="color:#fff;">Online Aidat Ödeme</h3>
-                <p style="font-size:13px; color:rgba(255,255,255,0.8); margin:0 0 14px;">
-                    Üyelik aidatı ve katkı ödemelerinizi VakıfBank 3D Secure Güvenli Ortak Ödeme sistemi üzerinden hızlıca yapabilirsiniz.
-                </p>
-                <a href="<?= e(url('aidat.php')) ?>" class="btn-kasiad" style="width:100%;">
-                    <i class="fa-regular fa-credit-card"></i> Ödeme Sayfasına Git
-                </a>
-            </div>
         </aside>
 
         <div class="content-card prose">

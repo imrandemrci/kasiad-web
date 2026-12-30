@@ -40,8 +40,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && verify_csrf()) {
     }
 }
 
-admin_header('Genel Site Ayarları', 'ayarlar');
+admin_header('Site Bilgileri ve Yönetici Ayarları', 'ayarlar');
 ?>
+
+<div class="sub-tabs">
+    <a href="<?= e(url('admin/ayarlar.php')) ?>" class="btn btn-primary">Site Bilgileri &amp; Şifre</a>
+    <a href="<?= e(url('admin/mesajlar.php')) ?>" class="btn btn-secondary">İletişim Mesajları</a>
+</div>
 
 <?php if ($alert): ?>
     <div class="alert alert-<?= e($alert['type']) ?>"><?= e($alert['msg']) ?></div>

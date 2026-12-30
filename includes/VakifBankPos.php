@@ -315,9 +315,21 @@ class VakifBankPos
                 libxml_use_internal_errors(true);
                 $xml = simplexml_load_string($trimmed);
                 if ($xml !== false) {
-                    $rc = (string)($xml->ResultCode ?? $xml->VposResponse->ResultCode ?? $xml->Rc ?? '');
-                    $msg = (string)($xml->ResultDetail ?? $xml->VposResponse->ResultDetail ?? $xml->ResponseMessage ?? '');
-                    $auth = (string)($xml->AuthCode ?? $xml->VposResponse->AuthCode ?? '');
+                    $rc = (string)($xml->ResultCode
+                        ?? $xml->VposResponse->ResultCode
+                        ?? $xml->TransactionSearchResultInfo->VposResponse->ResultCode
+                        ?? $xml->Rc
+                        ?? $xml->ErrorCode
+                        ?? '');
+                    $msg = (string)($xml->ResultDetail
+                        ?? $xml->VposResponse->ResultDetail
+                        ?? $xml->TransactionSearchResultInfo->VposResponse->ResultDetail
+                        ?? $xml->ResponseMessage
+                        ?? '');
+                    $auth = (string)($xml->AuthCode
+                        ?? $xml->VposResponse->AuthCode
+                        ?? $xml->TransactionSearchResultInfo->VposResponse->AuthCode
+                        ?? '');
                 }
             }
         }
@@ -335,6 +347,58 @@ class VakifBankPos
             'result_code' => $rc ?: '9999',
             'message' => $msg ?: ($isSuccess ? 'Ödeme başarıyla tamamlandı.' : 'Ödeme doğrulanamadı veya reddedildi.'),
             'auth_code' => $auth,
+        ];
+    }
+
+    /**
+     * Yönetim panelinden bekleyen veya yarım kalan bir işlemi VakıfBank VposTransaction
+     * servisi üzerinden doğrudan sorgular (tarayıcıyı erken kapatan üyeler için).
+     *
+     * @return array{ok: bool, status: string, result_code: string, message: string, auth_code: string}
+     */
+    public function queryTransactionStatus(array $paymentRow): array
+    {
+        if ($this->mode === 'demo' || ($paymentRow['bank_mode'] ?? '') === 'demo') {
+            return [
+                'ok' => false,
+                'status' => (string)$paymentRow['status'],
+                'result_code' => 'DEMO',
+                'message' => 'Bu kayıt Demo / Simülasyon modunda oluşturulmuş. Gerçek banka sorgusu yalnızca Test veya Canlı POS modunda çalışır (isterseniz yanındaki Onayla / Reddet butonunu kullanabilirsiniz).',
+                'auth_code' => '',
+            ];
+        }
+
+        if ($this->merchantId === '' || $this->password === '') {
+            return [
+                'ok' => false,
+                'status' => (string)$paymentRow['status'],
+                'result_code' => 'CFG',
+                'message' => 'VakıfBank POS bilgileri (Üye İşyeri No / Şifre) tanımlı olmadığı için bankadan sorgulama yapılamadı.',
+                'auth_code' => '',
+            ];
+        }
+
+        $res = $this->verifyCallback($paymentRow, []);
+        if ($res['paid']) {
+            return [
+                'ok' => true,
+                'status' => 'paid',
+                'result_code' => $res['result_code'],
+                'message' => 'VakıfBank sorgusu başarılı: Ödeme tahsil edilmiş (Onay Kodu: ' . ($res['auth_code'] ?: '0000') . ').',
+                'auth_code' => $res['auth_code'],
+            ];
+        }
+
+        // İşlem henüz müşteri tarafından tamamlanmamış veya bulunamadı kodları
+        $notCompletedCodes = ['9999', '2029', '5033', '1117', ''];
+        $newStatus = in_array($res['result_code'], $notCompletedCodes, true) ? 'pending' : 'failed';
+
+        return [
+            'ok' => true,
+            'status' => $newStatus,
+            'result_code' => $res['result_code'],
+            'message' => 'VakıfBank yanıtı [' . $res['result_code'] . ']: ' . $res['message'],
+            'auth_code' => '',
         ];
     }
 }

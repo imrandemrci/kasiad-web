@@ -110,6 +110,11 @@ include __DIR__ . '/includes/header.php';
                     <?php foreach ($members as $m): ?>
                         <div class="member-card">
                             <div>
+                                <?php if (!empty($m['logo'])): ?>
+                                    <div style="height:68px; display:flex; align-items:center; justify-content:center; padding:8px; margin-bottom:12px; background:#f8f9fb; border:1px solid var(--kasiad-border); border-radius:var(--radius-sm);">
+                                        <img src="<?= e(url($m['logo'])) ?>" alt="<?= e($m['company_name']) ?>" loading="lazy" style="max-height:52px; max-width:100%; width:auto; object-fit:contain;">
+                                    </div>
+                                <?php endif; ?>
                                 <span class="member-sector-tag"><?= e($m['sector']) ?></span>
                                 <h3 class="member-company"><?= e($m['company_name']) ?></h3>
                                 <?php if (!empty($m['representative_name'])): ?>

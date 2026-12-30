@@ -18,7 +18,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && verify_csrf()) {
         $email = trim((string)($_POST['email'] ?? ''));
         $phone = trim((string)($_POST['phone'] ?? ''));
         $website = trim((string)($_POST['website'] ?? ''));
-        $dues = round((float)($_POST['annual_dues'] ?? 15000), 2);
+        $duesRaw = trim((string)($_POST['annual_dues'] ?? ''));
+        $dues = $duesRaw !== '' ? round((float)$duesRaw, 2) : 0.00;
         $portalPass = trim((string)($_POST['portal_password'] ?? ''));
 
         if ($company !== '') {
@@ -60,7 +61,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && verify_csrf()) {
                 $app['phone'],
                 $app['website'],
                 $app['address'],
-                (float)get_setting('default_annual_dues', '15000'),
+                (float)get_setting('default_annual_dues', '0'),
             ]);
             $pdo->prepare("UPDATE membership_applications SET status = 'approved' WHERE id = ?")->execute([$appId]);
             $alert = ['type' => 'success', 'msg' => 'Başvuru onaylandı ve firma Üye Rehberine eklendi!'];
@@ -91,12 +92,15 @@ admin_header('Üye Rehberi ve Başvuru Yönetimi', 'uyeler');
     <div class="alert alert-<?= e($alert['type']) ?>"><?= e($alert['msg']) ?></div>
 <?php endif; ?>
 
-<div style="display:flex; gap:10px; margin-bottom:18px;">
+<div class="sub-tabs">
     <a href="<?= e(url('admin/uyeler.php?tab=uyeler')) ?>" class="btn <?= $tab === 'uyeler' ? 'btn-primary' : 'btn-secondary' ?>">
         Üye Firmalar (<?= count($members) ?>)
     </a>
     <a href="<?= e(url('admin/uyeler.php?tab=basvurular')) ?>" class="btn <?= $tab === 'basvurular' ? 'btn-primary' : 'btn-secondary' ?>">
         Üyelik Ön Başvuruları (<?= count($applications) ?>)
+    </a>
+    <a href="<?= e(url('admin/yonetim-kurulu.php')) ?>" class="btn btn-secondary">
+        Yönetim Kurulu &amp; Çalışma Grupları
     </a>
 </div>
 
@@ -185,8 +189,9 @@ admin_header('Üye Rehberi ve Başvuru Yönetimi', 'uyeler');
                     <input type="text" name="representative_name" class="form-control" value="<?= e((string)($editMember['representative_name'] ?? '')) ?>">
                 </div>
                 <div class="form-group">
-                    <label class="form-label">Yıllık Aidat Tutarı (TL)</label>
-                    <input type="number" step="0.01" name="annual_dues" class="form-control" value="<?= e((string)($editMember['annual_dues'] ?? get_setting('default_annual_dues', '15000.00'))) ?>">
+                    <label class="form-label">Özel Aidat / Bakiye Tutarı (TL — Boş/0 ise serbest tutar)</label>
+                    <?php $editDues = (float)($editMember['annual_dues'] ?? 0); ?>
+                    <input type="number" step="0.01" min="0" name="annual_dues" class="form-control" value="<?= $editDues > 0 ? e((string)$editDues) : '' ?>" placeholder="Serbest tutar için boş bırakın">
                 </div>
                 <div class="form-group">
                     <label class="form-label">E-Posta (Üye Portalı Girişi İçin)</label>
@@ -230,7 +235,7 @@ admin_header('Üye Rehberi ve Başvuru Yönetimi', 'uyeler');
                         <td><strong><?= e($m['company_name']) ?></strong></td>
                         <td><?= e($m['sector']) ?></td>
                         <td><small><?= e((string)($m['email'] ?: '-')) ?></small></td>
-                        <td><?= e(format_money($m['annual_dues'] ?? 15000)) ?></td>
+                        <td><?= (float)($m['annual_dues'] ?? 0) > 0 ? e(format_money($m['annual_dues'])) : '<small style="color:var(--muted);">Serbest Tutar</small>' ?></td>
                         <td style="display:flex; gap:6px;">
                             <a href="<?= e(url('admin/uyeler.php?duzenle=' . (int)$m['id'])) ?>" class="btn btn-secondary btn-sm">Düzenle</a>
                             <form method="post" onsubmit="return confirm('Bu üyeyi silmek istediğinize emin misiniz?');">

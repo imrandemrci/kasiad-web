@@ -35,6 +35,7 @@ function db(): PDO
     }
 
     ensure_schema_and_seed($pdo);
+    ensure_v2_schema_and_data($pdo);
     return $pdo;
 }
 
@@ -127,7 +128,7 @@ function ensure_schema_and_seed(PDO $pdo): void
             address TEXT,
             logo VARCHAR(255),
             password_hash VARCHAR(255),
-            annual_dues DECIMAL(12,2) DEFAULT 15000.00,
+            annual_dues DECIMAL(12,2) DEFAULT 0.00,
             is_active INT DEFAULT 1,
             created_at DATETIME DEFAULT CURRENT_TIMESTAMP
         )$engine",
@@ -192,4 +193,71 @@ function ensure_schema_and_seed(PDO $pdo): void
 
     require_once __DIR__ . '/seed.php';
     seed_initial_data($pdo);
+}
+
+function ensure_v2_schema_and_data(PDO $pdo): void
+{
+    static $v2Checked = false;
+    if ($v2Checked) {
+        return;
+    }
+    $v2Checked = true;
+
+    try {
+        $stmt = $pdo->query("SELECT setting_value FROM settings WHERE setting_key = 'schema_version'");
+        if ($stmt && (int)$stmt->fetchColumn() >= 2) {
+            return;
+        }
+    } catch (Throwable) {
+        return;
+    }
+
+    $isMysql = (DB_DRIVER === 'mysql');
+    $autoInc = $isMysql ? 'INT AUTO_INCREMENT PRIMARY KEY' : 'INTEGER PRIMARY KEY AUTOINCREMENT';
+    $engine = $isMysql ? ' ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci' : '';
+
+    $pdo->exec(
+        "CREATE TABLE IF NOT EXISTS hero_slides (
+            id $autoInc,
+            eyebrow VARCHAR(120) DEFAULT 'KAHRAMANMARAŞ · TÜRKİYE',
+            title VARCHAR(255) NOT NULL,
+            summary TEXT,
+            image VARCHAR(255),
+            btn1_label VARCHAR(80),
+            btn1_url VARCHAR(255),
+            btn2_label VARCHAR(80),
+            btn2_url VARCHAR(255),
+            sort_order INT DEFAULT 1,
+            is_active INT DEFAULT 1
+        )$engine"
+    );
+
+    $pdo->exec(
+        "CREATE TABLE IF NOT EXISTS press_items (
+            id $autoInc,
+            source_name VARCHAR(120) NOT NULL,
+            published_date VARCHAR(60),
+            title VARCHAR(255) NOT NULL,
+            summary TEXT,
+            external_url VARCHAR(500) NOT NULL,
+            image VARCHAR(255),
+            sort_order INT DEFAULT 1,
+            is_active INT DEFAULT 1,
+            created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+        )$engine"
+    );
+
+    $pdo->exec(
+        "CREATE TABLE IF NOT EXISTS menu_items (
+            id $autoInc,
+            menu_key VARCHAR(60) NOT NULL,
+            label VARCHAR(100) NOT NULL,
+            url VARCHAR(255) NOT NULL,
+            sort_order INT DEFAULT 1,
+            is_visible INT DEFAULT 1
+        )$engine"
+    );
+
+    require_once __DIR__ . '/seed.php';
+    seed_v2_upgrade($pdo);
 }

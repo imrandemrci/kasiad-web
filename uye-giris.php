@@ -62,6 +62,10 @@ include __DIR__ . '/includes/header.php';
                 <em>(Giriş yapmadan hızlı aidat ödemek için <a href="<?= e(url('aidat.php')) ?>" style="color:var(--kasiad-red); font-weight:600;">Online Aidat Ödeme</a> sayfasını da kullanabilirsiniz.)</em>
             </p>
 
+            <?php if ($flashLogin = flash('member_login_msg')): ?>
+                <div class="alert alert-<?= e($flashLogin['type']) ?>"><?= e($flashLogin['message']) ?></div>
+            <?php endif; ?>
+
             <?php if ($error !== ''): ?>
                 <div class="alert alert-danger"><?= e($error) ?></div>
             <?php endif; ?>
@@ -69,12 +73,15 @@ include __DIR__ . '/includes/header.php';
             <form method="post" action="<?= e(url('uye-giris.php')) ?>">
                 <?= csrf_field() ?>
                 <div class="form-group">
-                    <label class="form-label">Kayıtlı Kurumsal E-Posta</label>
-                    <input type="email" name="email" class="form-control" required placeholder="ornek@firma.com.tr">
+                    <label class="form-label" for="member_email">Kayıtlı Kurumsal E-Posta</label>
+                    <input id="member_email" type="email" name="email" class="form-control" autocomplete="email" required placeholder="ornek@firma.com.tr">
                 </div>
                 <div class="form-group">
-                    <label class="form-label">Şifre</label>
-                    <input type="password" name="password" class="form-control" required placeholder="••••••••">
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; gap:8px;">
+                        <label class="form-label" for="member_password" style="margin-bottom:0;">Şifre</label>
+                        <a href="<?= e(url('uye-sifre-sifirla.php')) ?>" style="font-size:12.5px; color:var(--kasiad-red); font-weight:600;">Şifremi Unuttum</a>
+                    </div>
+                    <input id="member_password" type="password" name="password" class="form-control" autocomplete="current-password" required placeholder="••••••••">
                 </div>
                 <button type="submit" class="btn-kasiad" style="width:100%;">
                     <i class="fa-solid fa-right-to-bracket"></i> Giriş Yap
@@ -82,7 +89,8 @@ include __DIR__ . '/includes/header.php';
             </form>
 
             <div style="margin-top:20px; padding-top:16px; border-top:1px solid var(--kasiad-border); font-size:13px; color:var(--kasiad-muted); text-align:center;">
-                Üye şifrenizi bilmiyorsanız Genel Sekreterliğimizden (<strong><?= e(get_setting('contact_phone')) ?></strong>) talep edebilirsiniz.
+                Şifrenizi mi unuttunuz? <a href="<?= e(url('uye-sifre-sifirla.php')) ?>" style="color:var(--kasiad-red); font-weight:600;">Online şifre sıfırlama talebi oluşturun</a><br>
+                <span style="font-size:12px;">veya Genel Sekreterliğimize (<strong><?= e(get_setting('contact_phone')) ?></strong>) ulaşın.</span>
             </div>
         </div>
     </div>

@@ -1,0 +1,322 @@
+{
+  "slides": [
+    {
+      "eyebrow": "KASİAD 360 Kurumlar Konuşuyor Programı",
+      "title": "KASİAD360, Kahramanmaraş’ta Kamu ve İş Dünyasını Buluşturdu",
+      "summary": "Kahramanmaraş Sanayici ve İş İnsanları Derneği (KASİAD), düzenlediği KASİAD360 “Kurumlar Konuşuyor” programında kamu kurumlarının yöneticileriyle iş dünyasını bir araya getirdi. Toplantıda üretim, yatırım, istihdam, teşvikler ve sanayicilerin sorunları ele alındı.\r\n\r\nKahramanmaraş’ta",
+      "image": "assets/images/slider/20261229-203437-5fb8c0fc0d39ef87.jpg",
+      "btn1_label": "Detayları İncele",
+      "btn1_url": "haber-detay.php?slug=haber-kasiad-360-kurumlar-konusuyor-programi",
+      "btn2_label": "",
+      "btn2_url": "",
+      "sort_order": 1
+    },
+    {
+      "eyebrow": "İklim Değişikliği ve Geleceğin Meslekleri Konulu Söyleşi",
+      "title": "KASİAD, Kahramanmaraşlı Gençleri İklim Değişikliği ve Geleceğin Meslekleri Konusunda Bilgilendirdi",
+      "summary": "KASİAD’ın düzenlediği söyleşide öğrenciler, iklim değişikliğinin iş dünyasına etkilerini ve gelecekte öne çıkacak meslekleri uzmanından dinledi.",
+      "image": "assets/images/slider/20261229-204757-4fb2b5b0e1b0cfe9.jpg",
+      "btn1_label": "Detayları İncele",
+      "btn1_url": "haber-detay.php?slug=haber-iklim-degisikligi-ve-gelecegin-meslekleri-konulu-soylesi",
+      "btn2_label": "",
+      "btn2_url": "",
+      "sort_order": 2
+    },
+    {
+      "eyebrow": "Yapay Zekâ Temelleri: İş Dünyası İçin Başlangıç Eğitimi",
+      "title": "KASİAD’dan Kahramanmaraş İş Dünyasına Yapay Zekâ Eğitimi",
+      "summary": "Kahramanmaraş Sanayici ve İş İnsanları Derneği (KASİAD), iş dünyasının dijital dönüşüm sürecine katkı sağlamak amacıyla iki gün süren yapay zekâ eğitimi düzenledi. Programda iş insanları, yapay zekâ teknolojilerinin iş süreçlerinde kullanımı ve dijital otomasyon sistemleri hakkında bilgi edindi.",
+      "image": "assets/images/slider/20261229-195527-edb7f18e9cd6fdd4.jpg",
+      "btn1_label": "Detayları İncele",
+      "btn1_url": "haber-detay.php?slug=haber-kasiaddan-kahramanmaras-is-dunyasina-yapay-zeka-egitimi",
+      "btn2_label": "",
+      "btn2_url": "",
+      "sort_order": 3
+    },
+    {
+      "eyebrow": "KAHRAMANMARAŞ · TÜRKİYE",
+      "title": "KASİAD Şirketler Ligi’nde Şampiyon Sezal Spor",
+      "summary": "Kahramanmaraş’ta Sporun Birleştirici Gücü Sahaya Yansıdı",
+      "image": "assets/images/slider/20261225-104319-5b0ac67ffea54e9d.jpg",
+      "btn1_label": "Projelerimiz",
+      "btn1_url": "projeler.php",
+      "btn2_label": "Kurumsal",
+      "btn2_url": "sayfa.php?slug=tarihce",
+      "sort_order": 4
+    },
+    {
+      "eyebrow": "KAHRAMANMARAŞ · TÜRKİYE",
+      "title": "5. KASİAD ÖDÜL GECESİ",
+      "summary": "KAHRAMANMARAŞ’IN DEĞERLERİ 5. KASİAD ÖDÜL GECESİ’NDE TAÇLANDI",
+      "image": "assets/images/slider/20261229-202108-9a47b3d317495149.jpg",
+      "btn1_label": "Üyelerimizi Tanıyın",
+      "btn1_url": "uyeler.php",
+      "btn2_label": "Başkanın Mesajı",
+      "btn2_url": "sayfa.php?slug=baskanin-mesaji",
+      "sort_order": 5
+    },
+    {
+      "eyebrow": "GELECEK · İNOVASYON",
+      "title": "Kahramanmaraş'ın Geleceğine Yatırım",
+      "summary": "Genç girişimcileri, kadınların iş dünyasındaki etkinliğini ve eğitim odaklı projeleri destekliyoruz.",
+      "image": "assets/images/slider/photo-1581092921461-eab62e97a780.jpg",
+      "btn1_label": "Faaliyetlerimiz",
+      "btn1_url": "projeler.php",
+      "btn2_label": "İletişime Geçin",
+      "btn2_url": "iletisim.php",
+      "sort_order": 6
+    }
+  ],
+  "board": [
+    {
+      "full_name": "İsmail Dinçer",
+      "role_title": "Yönetim Kurulu Başkanı",
+      "photo": "assets/images/board/board-20261229-205253-4494d9449be988e1.jpg",
+      "sort_order": 1
+    },
+    {
+      "full_name": "İsmail Kurtul",
+      "role_title": "Başkan Yardımcısı",
+      "photo": "assets/images/board/ismail-kurtul-v2.jpg",
+      "sort_order": 2
+    },
+    {
+      "full_name": "Saadet Kübra Tanrıverdi",
+      "role_title": "Başkan Yardımcısı",
+      "photo": "assets/images/board/kubra-sirikci-tanriverdi.jpg",
+      "sort_order": 3
+    },
+    {
+      "full_name": "İsmail Nohutlu",
+      "role_title": "Yönetim Kurulu Üyesi",
+      "photo": "assets/images/board/ismail-nohutlu.jpg",
+      "sort_order": 4
+    },
+    {
+      "full_name": "Çağatay Emirmahmutoğlu",
+      "role_title": "Yönetim Kurulu Üyesi",
+      "photo": "assets/images/board/cagatay-emirmahmutoglu.jpg",
+      "sort_order": 5
+    },
+    {
+      "full_name": "Abdullah Demir",
+      "role_title": "Yönetim Kurulu Üyesi",
+      "photo": "assets/images/board/abdullah-demir.jpg",
+      "sort_order": 6
+    },
+    {
+      "full_name": "Merve Bayazıt Çelebi",
+      "role_title": "Yönetim Kurulu Üyesi",
+      "photo": "assets/images/board/merve-bayazit-celebi.jpg",
+      "sort_order": 7
+    },
+    {
+      "full_name": "Emre Sezal",
+      "role_title": "Yönetim Kurulu Üyesi",
+      "photo": "assets/images/board/board-20261229-205854-745ef7130013ce15.png",
+      "sort_order": 8
+    },
+    {
+      "full_name": "Ertuğrul Kazancı",
+      "role_title": "Yönetim Kurulu Üyesi",
+      "photo": "assets/images/board/ertugrul-kazanci.jpg",
+      "sort_order": 9
+    },
+    {
+      "full_name": "Melih Hüsnü Öksüz",
+      "role_title": "Yönetim Kurulu Üyesi",
+      "photo": "assets/images/board/melih-oksuz.jpg",
+      "sort_order": 10
+    },
+    {
+      "full_name": "Hacı Mustafa Sağ",
+      "role_title": "Yönetim Kurulu Üyesi",
+      "photo": "assets/images/board/haci-mustafa-sag.jpg",
+      "sort_order": 11
+    },
+    {
+      "full_name": "Sevde Tanrıverdi Doğan",
+      "role_title": "Yönetim Kurulu Üyesi",
+      "photo": "assets/images/board/sevde-tanriverdi-dogan.jpg",
+      "sort_order": 12
+    },
+    {
+      "full_name": "Ebrar Akkaya",
+      "role_title": "Yönetim Kurulu Üyesi",
+      "photo": "assets/images/board/ebrar-akkaya.jpg",
+      "sort_order": 13
+    },
+    {
+      "full_name": "Veysel Onur Kaynar",
+      "role_title": "Yönetim Kurulu Üyesi",
+      "photo": "assets/images/board/veysel-onur-kaynar.jpg",
+      "sort_order": 14
+    },
+    {
+      "full_name": "Alperen Balsuyu",
+      "role_title": "Yönetim Kurulu Üyesi",
+      "photo": "assets/images/board/alperen-balsuyu.jpg",
+      "sort_order": 15
+    }
+  ],
+  "posts": [
+    {
+      "slug": "haber-kasiad-odulleri-2026",
+      "category": "etkinlikler",
+      "title": "Kahramanmaraş’ın Değerleri 5. KASİAD Ödül Gecesi’nde Taçlandı",
+      "summary": "Kahramanmaraş Sanayici ve İş İnsanları Derneği (KASİAD) tarafından bu yıl 5’incisi düzenlenen “KASİAD Ödülleri”, iş, sanat, akademi ve siyaset dünyasını bir araya getirdi. Ünlü sunucu Ece Erken’in sunumuyla renklenen gecede, şehre değer katan isimler ödülleriyle buluşurken; KASİAD Başkanı İsmail Dinçer’in sanayi, ekonomi ve toplumsal dönüşüm üzerine yaptığı konuşma geceye damga vurdu.",
+      "content": "<p class=\"story-lead\"><!-- PAGE_INTRO_START -->Kahramanmaraş Sanayici ve İş İnsanları Derneği (KASİAD) tarafından bu yıl 5’incisi düzenlenen “KASİAD Ödülleri”, iş, sanat, akademi ve siyaset dünyasını bir araya getirdi. Ünlü sunucu Ece Erken’in sunumuyla renklenen gecede, şehre değer katan isimler ödülleriyle buluşurken; KASİAD Başkanı İsmail Dinçer’in sanayi, ekonomi ve toplumsal dönüşüm üzerine yaptığı konuşma geceye damga vurdu.<!-- PAGE_INTRO_END --></p>\n<p>Kahramanmaraş iş dünyasının çatı kuruluşlarından KASİAD, geleneksel hale getirdiği ödül gecesinin beşincisini görkemli bir törenle gerçekleştirdi. Ece Erken’in başarılı sunumuyla gerçekleşen gecede, şehrin kültüründen sanatına, akademisinden sporuna kadar pek çok alanda fark yaratan isimler ödüllendirildi.</p>\n<h2>Protokolden Yoğun Katılım</h2>\n<p>Şehrin birlik ve beraberlik ruhunu yansıtan geceye protokol üyeleri ve iş dünyası yoğun ilgi gösterdi. Törene; Kahramanmaraş Valisi <strong>Mükerrem Ünlüer</strong>, 2. Zırhlı Tugay Komutanı Tuğgeneral <strong>Hakan Kan</strong>, Kahramanmaraş Cumhuriyet Başsavcısı <strong>Ramazan Murat Tiryaki</strong>, KSÜ Rektörü Prof. Dr. <strong>İbrahim Taner Okumuş</strong>, Onikişubat Kaymakamı <strong>Salih Çiğdem</strong>, Dulkadiroğlu Kaymakamı <strong>Hicabi Aytemur</strong>, Onikişubat Belediye Başkanı <strong>Hanifi Toptaş</strong>, İl Emniyet Müdürü <strong>Beyti Kalaycı</strong>, İl Sağlık Müdürü <strong>Vehbi Şirikçi</strong>, İl Milli Eğitim Müdürü <strong>Turan Akpınar</strong>, İŞKUR İl Müdürü <strong>Ali Güner</strong>, İl Sanayi ve Teknoloji Müdürü <strong>Serhat Yay</strong> ve İl Kültür ve Turizm Müdürü <strong>Fetih Yanardağ</strong> katıldı.</p>\n<p>KASİAD Danışma Kurulu Başkanı <strong>Hanefi Öksüz</strong> ile Danışma Kurulu üyeleri <strong>Ali Emiroğlu, Atilla Kanbur, Abdulkadir Kurtul, Mahmut Arıkan</strong> ve <strong>Ahmet Kamil Şirikçi</strong>, KMTSO Başkanı <strong>Mustafa Buluntu</strong>, iş insanları ve çok sayıda davetli de gecede yer aldı.</p>\n<h2>Başkan İsmail Dinçer: “Toplumlar Ancak Kültürleriyle Var Olur”</h2>\n<p>Gecenin açılış konuşmasını yapan KASİAD Yönetim Kurulu Başkanı <strong>İsmail Dinçer</strong>, ödüllerin alanında yetkin isimlerden oluşan Aday Belirleme Kurulu tarafından belirlendiğini ve yalnızca KASİAD üyelerinin oylarıyla sahiplerini bulduğunu vurguladı. Organizasyonun hayata geçmesinde emeği geçen yönetim kurulu üyelerine, Aday Belirleme Kurulu’na, Kübra Şirikçi Tanrıverdi, Çağatay Emirmahmutoğlu, Elvin Şenel Özsolak’a ve gecenin sponsoru SG Pamuk ailesi adına Sultan Gürsel Çıngı’ya teşekkür eden Dinçer, iş dünyasının neden kültür ve sanata eğilmesi gerektiğini ifade etti.</p>\n<blockquote>“Beş yıldır düzenlediğimiz bu gecelerde amacımız; topluma değer katan insanlara iş dünyamız ve şehrimiz adına teşekkür etmek ve özellikle gençlerimize örnek teşkil etmektir. Ekonomik zorluklar arasında bir iş insanları derneğinin kültüre, sanata, spora ve bilime bu şekilde eğilmesi ilk bakışta izaha muhtaç görülebilir. Ancak Gazi Mustafa Kemal ve arkadaşlarının, savaşın en zorlu günlerinde, Temmuz 1921’de Maarif Kongresi’ni düzenlemesi gibi bizler de aynı azimle onların izinden gidiyoruz. Toplumların ancak kültürleriyle var olacağı, eğitimin ve kültürün bir bağımsızlık savaşı derecesinde önemli olduğu gerçeğine olan inancımız tamdır.”</blockquote>\n<div class=\"story-gallery\"></div>\n<h2>“Sanayinin Kaybetmesi, Ülkenin Kaybetmesidir”</h2>\n<p>Konuşmasında sanayicinin ve üretim dünyasının içinde bulunduğu ekonomik tabloya da dikkat çeken Başkan Dinçer, rekabet gücü ve finansmana erişim konusunda önemli uyarılarda bulundu:</p>\n<blockquote>“KASİAD Başkanı olarak gerçeği ifade etmek benim için bir mesuliyettir. Çok acil şekilde rakip ülkelerle rekabet edebilecek maliyet seviyelerini yakalayamaz ve geçmiş yılların yaralarını sarabilecek makul oranlarda finansmana ulaşamazsak, sanayimiz telafisi mümkün olmayan yaralar alacaktır. Sanayinin kaybetmesi yalnızca sanayicinin kaybetmesi demek değildir; verginin, ithalat-ihracat dengesinin ve istihdamın da kaybı demektir. Çünkü bu fabrikalar, hissedarları değilse de bu ülkeye aittir. Biz doğal kaynak zengini veya finans cenneti bir ülke değiliz; çalışıp üreterek, emeğimizle kazanmak dışında uzun vadeli bir refaha ulaşmamız mümkün değildir.”</blockquote>\n<h2>“Yapay Zekâyı ve Yeni Kuşağı Yakalamak Zorundayız”</h2>\n<p>İş dünyasına özeleştiri de yapan Dinçer, sanayinin teknoloji ve genç kuşakla entegre olması gerektiğini belirterek şöyle devam etti:</p>\n<blockquote>“Dünyadaki olumsuz ekonomik şartlardan bağımsız olarak iş dünyamız kendi çarelerini üretmek zorundadır. Endüstriyel robotların ve yapay zekânın gelişimini göz ardı etmemeli, dünyanın eşiğinde olduğu sıçrama noktasını kaçırmamalıyız. ‘Gençler sanayide çalışmak istemiyor’ demek yerine, üretim tesislerimizde yeni kuşağın sosyal ihtiyaçlarına cevap verecek dönüşümleri yapmalıyız. İşte bu dönüşüm için sanatçılarımıza, akademisyenlerimize ve topluma duyarlı herkese ihtiyacımız var. KASİAD Ödülleri’nin amacı, toplumun birbirine muhtaç olan bu farklı kesimlerini güzel bir sebeple kaynaştırmaktı. Bugün bu salona baktığımda bu amacın gerçekleştiğini mutlulukla görüyorum.”</blockquote>\n<h2>5. KASİAD Ödülleri Sahiplerini Buldu</h2>\n<p>Konuşmaların ardından Ece Erken’in sunumuyla ödül törenine geçildi. 14 farklı kategoride Kahramanmaraş’a değer katan isimlere ödülleri protokol üyeleri tarafından takdim edildi:</p>\n<ul class=\"award-list\"><li><strong>Yılın Turizm Elçisi:</strong> Veysel Gülmez <em>Ödülü Takdim Eden: Kahramanmaraş Valisi Mükerrem Ünlüer</em></li><li><strong>Yılın Gastronomi Elçisi:</strong> Duygu Şan ve Rukiye Cindo Demir <em>Ödülü Takdim Eden: 2. Zırhlı Tugay Komutanı Tuğgeneral Hakan Kan</em></li><li><strong>Yılın E-Tanıtımı:</strong> Tamer Çabuk – Uçan Püsük</li><li><strong>Yılın Sanatçısı:</strong> Zekâi Bilgen <em>Ödülü Takdim Eden: Kahramanmaraş Cumhuriyet Başsavcısı Ramazan Murat Tiryaki</em></li><li><strong>Yılın Akademisyeni:</strong> Prof. Dr. Mehmet Akif Kireçci <em>Ödülü Takdim Eden: KSÜ Rektörü Prof. Dr. İbrahim Taner Okumuş</em></li><li><strong>Yılın Sporcusu:</strong> Zeynep Sude Bilginer <em>Ödülü Takdim Eden: Onikişubat Belediye Başkanı Hanifi Toptaş</em></li><li><strong>Yılın Kültür Varlığını Koruma Ödülü:</strong> Derya Kılınç Koca ve Esra Çetin <em>Ödülü Takdim Eden: İl Kültür ve Turizm Müdürü Fetih Yanardağ</em></li><li><strong>Yılın Edebiyatçısı:</strong> Prof. Dr. Selim Somuncu <em>Ödülü Takdim Eden: İl Emniyet Müdürü Beyti Kalaycı</em></li><li><strong>Yılın Sosyal Sorumluluk Projesi:</strong> Özlem Çakmak – Melek Çocuklar ve Aileleri Yaşam Derneği <em>Ödülü Takdim Eden: Dulkadiroğlu Kaymakamı Hicabi Aytemur</em></li><li><strong>Yılın Yerel İnovatif Ürünü:</strong> Habibe Özdemir <em>Ödülü Takdim Eden: Onikişubat Kaymakamı Salih Çiğdem</em></li><li><strong>Yılın Yaşayan Değeri / Tarihi:</strong> Mustafa Okumuş <em>Ödülü Takdim Eden: KASİAD Danışma Kurulu Başkanı Hanefi Öksüz</em></li><li><strong>KASİAD Özel Ödülü (Türk Bayrağı):</strong> Onikişubat Belediye Başkanı Hanifi Toptaş <em>Ödülü Takdim Eden: KASİAD Başkanı İsmail Dinçer</em></li><li><strong>KASİAD Onur Ödülü:</strong> Ahmet Görgülü <em>Ödülü Takdim Eden: KASİAD Başkanı İsmail Dinçer</em></li><li><strong>Jüri Heyeti Plaketleri</strong> <em>Ödülü Takdim Eden: İl Milli Eğitim Müdürü Turan Akpınar</em></li></ul>\n<p>Gece, ödül alan isimler ve protokol üyelerinin toplu hatıra fotoğrafı çekimiyle sona erdi.</p>",
+      "image": "assets/images/news/kasiad-odulleri-toplu.png",
+      "published_at": "2026-10-21 12:00:00"
+    },
+    {
+      "slug": "haber-donusum",
+      "category": "haberler",
+      "title": "Sanayide dönüşüm için ortak gündem",
+      "summary": "Bir üretim hattında enerji tüketimini nasıl izleriz? Bu sektör dosyası, işletmelerin sayaç verilerini üretim miktarıyla birlikte okuyarak verimlilik fırsatlarını belirlemesini ele alıyor.",
+      "content": "<a class=\"link\" href=\"haberler\">← Haberlere dön</a><header class=\"story-head\"><small>KASİAD / HABER</small><time>12 EKİM 2026</time></header><img class=\"story-image\" src=\"assets/images/news/photo-1581092921461-eab62e97a780.jpg\" alt=\"\"><div class=\"story-copy\"><p><!-- PAGE_INTRO_START -->Bir üretim hattında enerji tüketimini nasıl izleriz? Bu sektör dosyası, işletmelerin sayaç verilerini üretim miktarıyla birlikte okuyarak verimlilik fırsatlarını belirlemesini ele alıyor.<!-- PAGE_INTRO_END --></p><p>Bir fabrikanın aylık elektrik tüketimi tek başına verimliliği anlatmaz. Aynı dönemde üretilen parça sayısı ya da kumaş miktarı da hesaba katıldığında, üretim başına tüketimin nasıl değiştiği görülebilir. Bu karşılaştırma, bakım veya süreç iyileştirmesi gerektiren hatları incelemek için bir başlangıç sunar.</p></div><a class=\"link\" href=\"haberler\">Tüm haberler →</a>",
+      "image": "assets/images/news/photo-1581092921461-eab62e97a780.jpg",
+      "published_at": "2026-10-12 12:00:00"
+    },
+    {
+      "slug": "haber-kasiad-sirketler-liginde-sampiyon-sezal-spor-kahramanmarasta-sporun-bi",
+      "category": "etkinlikler",
+      "title": "KASİAD Şirketler Ligi’nde Şampiyon Sezal Spor: Kahramanmaraş’ta Sporun Birleştirici Gücü Sahaya Yansıdı",
+      "summary": "Kahramanmaraş Sanayici ve İş İnsanları Derneği (KASİAD) tarafından iş dünyasını sporun birleştirici çatısı altında buluşturmak amacıyla düzenlenen KASİAD Şirketler Ligi Basketbol Turnuvası, nefes kesen final mücadeleleriyle sona erdi. Hem Kahramanmaraş’ta hem de bölgede bir ilke imza atan organizasyon, kıyasıya rekabetin yanı sıra iş dünyası temsilcilerini, çalışanları ve aileleri unutulmaz bir şölende bir araya getirdi.",
+      "content": "<p class=\"story-lead\"><!-- PAGE_INTRO_START -->Kahramanmaraş Sanayici ve İş İnsanları Derneği (KASİAD) tarafından iş dünyasını sporun birleştirici çatısı altında buluşturmak amacıyla düzenlenen KASİAD Şirketler Ligi Basketbol Turnuvası, nefes kesen final mücadeleleriyle sona erdi. Hem Kahramanmaraş’ta hem de bölgede bir ilke imza atan organizasyon, kıyasıya rekabetin yanı sıra iş dünyası temsilcilerini, çalışanları ve aileleri unutulmaz bir şölende bir araya getirdi.<!-- PAGE_INTRO_END --></p>\n<p>Toplam 16 kurumsal takımın ve 64’ten fazla sporcunun parkeye çıktığı turnuvada; Arıkan Mensucat, Kipaş Basket, Akedaş Perakende, Nipaş Basket, AKEDAŞ, Doru Mobilya 1, Kipaş Nişasta, Kipaş Kağıt, DGA Havacılık, İskur Tekstil, Sezal Spor, Doru Mobilya 2, Kipaş Eğitim, İsfa Metal, Hascevher Metal ve Elektrik Otomasyon takımları şampiyonluk için ter döktü.</p>\n<h2>Kıyasıya Mücadelede Zirve Sezal Spor’un Oldu</h2>\n<p>Turnuva boyunca seyir zevki yüksek, başa baş geçen efsanevi karşılaşmalar yaşandı. Parkede centilmenlik ve yüksek temponun hakim olduğu final etabının ardından turnuva sıralaması şu şekilde gerçekleşti:</p>\n<ul><li><strong>Şampiyon:</strong> Sezal Spor</li><li><strong>İkinci:</strong> İskur Tekstil</li><li><strong>Üçüncü:</strong> DGA Havacılık</li></ul>\n<h2>İş, Spor ve Protokol Dünyası Finalde Buluştu</h2>\n<p>Büyük bir coşkuya sahne olan final müsabakalarını ve ödül törenini iş ve siyaset dünyasından çok sayıda önemli isim yerinde takip etti. Final programına;</p>\n<ul><li>Onikişubat Belediye Başkanı Mehmet Hanifi Toptaş</li><li>Kahramanmaraş Gençlik ve Spor İl Müdürü Yasin Özdemir</li><li>KASİAD Kurucu Başkanı ve Kipaş Holding Yönetim Kurulu Başkanı Mehmet Hanifi Öksüz</li><li>KASİAD Yönetim Kurulu Başkanı İsmail Dinçer</li><li>KASİAD Yönetim Kurulu Başkan Yardımcıları İsmail Kurtul ve Kübra Şirikçi Tanrıverdi</li><li>KASİAD Yönetim Kurulu Üyeleri, firma temsilcileri, şirket çalışanları ve sporsever aileler katıldı.</li></ul>\n<h2>Aileler Tribünde, İkramlar Eşliğinde Festival Havası</h2>\n<p>Sahadaki çekişmeli mücadelelerin yanında organizasyon adeta bir kurumlar arası festivale dönüştü. Çalışanların aileleri ve çocuklarıyla birlikte tribünleri doldurarak takımlarını desteklediği organizasyonda, katılımcılara et döner ve zengin ikramlar sunuldu. Etkinlik boyunca devam eden ikramlar ve samimi atmosfer, çalışanlar ve davetliler tarafından büyük bir memnuniyetle karşılandı. Katılımcı şirket temsilcileri ve sporseverler, kentte iş yaşamı ile sosyal hayatı böylesine profesyonel bir platformda buluşturdukları için KASİAD Başkanı İsmail Dinçer ve emeği geçen tüm ekibe teşekkürlerini iletti.</p>\n<h2>Başkan İsmail Dinçer: &quot;Bölgemizde Bir İlki Gerçekleştirdik, Devamı Gelecek&quot;</h2>\n<p>Kupa ve madalya töreninde konuşan KASİAD Yönetim Kurulu Başkanı İsmail Dinçer, şehrin sosyal dokusuna ve iş birliğine katkı sağlayan bu organizasyondan duyduğu memnuniyeti dile getirerek şu ifadeleri kullandı:</p>\n<blockquote>&quot;KASİAD Şirketler Ligi’nin ilk turnuvasını basketbol branşında başarıyla tamamladık. Parkede centilmence mücadele eden, turnuvaya renk katan 16 takımımızın her birini ve tüm sporcularımızı yürekten tebrik ediyorum. Zorlu maratonu zirvede tamamlayarak şampiyon olan Sezal Spor’u ise ayrıca kutluyorum. Bu turnuvada beni en çok gururlandıran ve mutlu eden tablo; çalışanlarımızın, taraftarlarımızın buraya aileleriyle, çocuklarıyla gelip tribünleri doldurması oldu. Sporun birleştirici ve kaynaştırıcı gücüne KASİAD çatısı altında hep birlikte şahitlik ettik. Kahramanmaraş’ta ve bölgemizde bir ilki gerçekleştirdik. İnşallah bu birlikteliği geleneksel hale getirerek devamını da getireceğiz. Katılan tüm takımlarımıza, yöneticilerimize, çalışanlarımıza ve desteğini esirgemeyen tüm hemşehrilerimize teşekkür ediyorum.&quot;</blockquote>\n<p>Tören, dereceye giren takımlara kupa ve madalyalarının protokol üyeleri tarafından takdim edilmesi ve günün anısına çekilen hatıra fotoğraflarıyla sona erdi.</p>",
+      "image": "assets/images/news/20261225-105745-7d572d1b756a9191.jpg",
+      "published_at": "2026-10-04 12:00:00"
+    },
+    {
+      "slug": "haber-deneyim",
+      "category": "haberler",
+      "title": "İş dünyasında deneyim paylaşımı",
+      "summary": "Bu haberin odağında, farklı sektörlerden işletmelerin benzer tedarik sorunlarına geliştirdiği çözümler var. Stok planlaması ve yerel tedarikçilerle çalışma, deneyim paylaşımı için seçilen iki başlık.",
+      "content": "<a class=\"link\" href=\"haberler\">← Haberlere dön</a><header class=\"story-head\"><small>KASİAD / HABER</small><time>02 EKİM 2026</time></header><img class=\"story-image\" src=\"assets/images/news/photo-1497366754035-f200968a6e72.jpg\" alt=\"\"><div class=\"story-copy\"><p><!-- PAGE_INTRO_START -->Bu haberin odağında, farklı sektörlerden işletmelerin benzer tedarik sorunlarına geliştirdiği çözümler var. Stok planlaması ve yerel tedarikçilerle çalışma, deneyim paylaşımı için seçilen iki başlık.<!-- PAGE_INTRO_END --></p><p>Örneğin bir işletme kritik parçalar için ikinci bir tedarikçi belirlerken, bir diğeri sipariş sıklığını değiştirerek depodaki bekleme süresini azaltabilir. Deneyim paylaşımında bu kararların hangi koşullarda işe yaradığını konuşmak, başka bir işletmenin kendi ihtiyacına uygun çözümü seçmesine yardımcı olur.</p></div><a class=\"link\" href=\"haberler\">Tüm haberler →</a>",
+      "image": "assets/images/news/photo-1497366754035-f200968a6e72.jpg",
+      "published_at": "2026-10-02 12:00:00"
+    },
+    {
+      "slug": "haber-kasiad360-kurumlar-konusuyor",
+      "category": "etkinlikler",
+      "title": "KASİAD, kamu ve iş dünyasını aynı masada buluşturdu",
+      "summary": "KASİAD’ın “KASİAD360 Buluşmaları” kapsamında düzenlediği “Kurumlar Konuşuyor” programında sanayi, teşvikler, istihdam ve sosyal güvenlik başlıkları ele alındı. Dört kritik kurumun il müdürlerinin katıldığı toplantıda, iş dünyasının sahada karşılaştığı sorunlar ve çözüm önerileri doğrudan ilgili yöneticilere aktarıldı.",
+      "content": "<p class=\"story-lead\"><!-- PAGE_INTRO_START -->KASİAD’ın “KASİAD360 Buluşmaları” kapsamında düzenlediği “Kurumlar Konuşuyor” programında sanayi, teşvikler, istihdam ve sosyal güvenlik başlıkları ele alındı. Dört kritik kurumun il müdürlerinin katıldığı toplantıda, iş dünyasının sahada karşılaştığı sorunlar ve çözüm önerileri doğrudan ilgili yöneticilere aktarıldı.<!-- PAGE_INTRO_END --></p>\n<p>Kahramanmaraş Sanayici ve İş İnsanları Derneği (KASİAD), kent ekonomisinin önemli gündemlerini kamu kurumları ve iş dünyasının temsilcileriyle birlikte değerlendirmeye devam ediyor.</p><p>Bu kapsamda KASİAD360 Buluşmaları çerçevesinde gerçekleştirilen “Kurumlar Konuşuyor” programı, kamu ve özel sektör arasındaki iletişim ve koordinasyonun güçlendirilmesine yönelik önemli bir buluşmaya sahne oldu.</p><p>KASİAD ev sahipliğinde düzenlenen programa iş dünyası temsilcileri yoğun ilgi gösterdi. Sanayi ve üretim altyapısından teşvik mekanizmalarına, istihdamdan sosyal güvenlik uygulamalarına kadar iş dünyasını doğrudan ilgilendiren birçok konu toplantının gündeminde yer aldı.</p>\n<h2>Dört kurumun yöneticileri iş dünyasıyla buluştu</h2><p>Programa Sanayi ve Teknoloji İl Müdürü <strong>Serhat Yay</strong>, KOSGEB İl Müdürü <strong>Yasin Yüksek</strong>, İŞKUR İl Müdürü <strong>Ali Güner</strong> ve SGK İl Müdürü <strong>Hüseyin Karaoğlan</strong> katıldı.</p><p>İl müdürleri, sorumlu oldukları kurumların faaliyet alanlarına ilişkin güncel uygulamalar, teşvik ve destek mekanizmaları, girişimcilik programları, iş gücü piyasasına yönelik çalışmalar ve sosyal güvenlik mevzuatındaki gelişmeler hakkında KASİAD üyelerine bilgi verdi.</p><p>Toplantının soru-cevap bölümünde ise sanayici ve iş insanlarının sahada karşılaştıkları sorunlar doğrudan ilgili kurum yöneticilerine iletildi. İş dünyasının yatırım, üretim ve istihdam süreçlerinde karşılaştığı bürokratik ve mevzuata ilişkin konuların da değerlendirildiği programda, kamu desteklerinden daha etkin yararlanılması ve kurumlar arasındaki iletişimin güçlendirilmesi üzerinde duruldu.</p>\n<div class=\"story-gallery\"></div>\n<h2>Dinçer: Kamu ve reel sektör aynı hedefe odaklanmalı</h2><p>KASİAD Yönetim Kurulu Başkanı <strong>İsmail Dinçer</strong>, programın ardından yaptığı değerlendirmede, kamu ile reel sektör arasındaki güçlü iletişimin Kahramanmaraş ekonomisinin gelişimi açısından önemli olduğunu belirtti.</p><p>Dinçer, iş dünyasının ihtiyaçlarının doğrudan ilgili kurum yöneticilerine aktarılmasının sorunların çözümüne katkı sunduğunu ifade ederek şöyle konuştu:</p><blockquote>“Şehrimizin sanayi gücünü yarınlara daha rekabetçi bir şekilde taşımak istiyorsak, kamu kurumlarımız ile reel sektör arasındaki bilgi akışını ve iletişimi en üst seviyede tutmak zorundayız. ‘Kurumlar Konuşuyor’ programımız, bürokratik süreçleri kısaltan ve sahanın nabzını doğrudan karar vericilere aktaran son derece verimli bir platform oldu.”</blockquote><p>İş dünyasının üretim, istihdam ve yatırım hedeflerine ulaşabilmesinde kamu tarafından sunulan teşvik, hibe ve sosyal güvenlik mekanizmalarının doğru anlaşılmasının önemine dikkat çeken Dinçer, dört il müdürünün aynı programda KASİAD üyeleriyle bir araya gelmesinin önemli bir kazanım olduğunu söyledi.</p><blockquote>“İş dünyamızın üretim, istihdam ve yatırım hedeflerinde karşılaştığı engelleri aşması; devletimizin sunduğu teşvik, hibe ve sosyal güvenlik mekanizmalarını eksiksiz kavramasıyla mümkündür. Dört kıymetli il müdürümüzün aynı anda üyelerimizle buluşması, sorulara anında çözüm aranması kentimiz adına büyük bir kazanımdır. Şehrimizin ortak geleceği, kamu ve özel sektörün ortak akılla hareket etmesine bağlıdır. Katkı ve katılımlarından ötürü tüm müdürlerimize ve üyelerimize teşekkür ediyorum.”</blockquote>\n<h2>KASİAD360 buluşmaları devam edecek</h2><p>KASİAD yönetimi, “Fikirden Deneyime, Şehrin Geleceğine 360° Bakış” vizyonuyla hayata geçirilen KASİAD360 Buluşmaları’nın önümüzdeki dönemde de devam edeceğini açıkladı.</p><p>Programın, iş dünyasının farklı alanlardaki ihtiyaçlarına yönelik bilgi paylaşımı ve doğrudan iletişim imkânı oluşturması hedefleniyor. Bu kapsamda ilerleyen süreçte finansman, dijital dönüşüm, dış ticaret ve yeşil dönüşüm gibi başlıklarda yeni buluşmalar düzenlenmesi planlanıyor.</p><p>KASİAD360 Buluşmaları ile kamu kurumları, iş dünyası ve kentin diğer paydaşları arasında bilgi ve deneyim paylaşımının artırılması, Kahramanmaraş’ın üretim, yatırım ve istihdam kapasitesine ilişkin gündemlerin ortak akılla ele alınması amaçlanıyor.</p>",
+      "image": "assets/images/news/kasiad360-kurumlar-konusuyor-toplanti.png",
+      "published_at": "2026-09-23 12:00:00"
+    },
+    {
+      "slug": "haber-kasiad-360-kurumlar-konusuyor-programi",
+      "category": "etkinlikler",
+      "title": "KASİAD 360 Kurumlar Konuşuyor Programı",
+      "summary": "KASİAD360, Kahramanmaraş’ta Kamu ve İş Dünyasını Buluşturdu Kahramanmaraş Sanayici ve İş İnsanları Derneği (KASİAD), düzenlediği KASİAD360 “Kurumlar Konuşuyor” programında kamu kurumlarının yöneticileriyle iş dünyasını bir araya getirdi. Toplantıda üretim, yatırım, istihdam, teşvikler ve sanayicilerin sorunları ele alındı.",
+      "content": "<p>KASİAD360, Kahramanmaraş’ta Kamu ve İş Dünyasını Buluşturdu Kahramanmaraş Sanayici ve İş İnsanları Derneği (KASİAD), düzenlediği KASİAD360 “Kurumlar Konuşuyor” programında kamu kurumlarının yöneticileriyle iş dünyasını bir araya getirdi. Toplantıda üretim, yatırım, istihdam, teşvikler ve sanayicilerin sorunları ele alındı.</p>\n<p>Kahramanmaraş’ta kamu ile özel sektör arasındaki iş birliğini güçlendirmeyi hedefleyen KASİAD360 buluşmaları devam ediyor. KASİAD Yönetim Kurulu Başkanı İsmail Dinçer’in öncülüğünde düzenlenen “Kurumlar Konuşuyor” programı, iş insanları ile kamu kurumlarının yöneticilerini aynı platformda buluşturdu.</p>\n<h2>KAMU KURUMLARININ YÖNETİCİLERİ SORULARI YANITLADI</h2>\n<p>Programda Kahramanmaraş İŞKUR Müdürü Ali Güner, SGK İl Müdürü Hüseyin Karaoğlan ve Sanayi ve Teknoloji İl Müdürü Serhat Yay, kurumlarının iş dünyasına yönelik hizmetleri ve destekleri hakkında bilgi verdi.</p>\n<p>Sanayici ve iş insanları, merak ettikleri konuları doğrudan kurum yöneticilerine ileterek çalışma hayatı, istihdam, teşvikler ve yatırım süreçleri hakkında görüş alışverişinde bulundu.</p>\n<h2>KAHRAMANMARAŞ EKONOMİSİ İÇİN İŞ BİRLİĞİ VURGUSU</h2>\n<p>Toplantıda Kahramanmaraş’ın üretim kapasitesinin geliştirilmesi, yeni yatırımların desteklenmesi ve sanayicilerin karşılaştığı sorunların çözümü üzerinde duruldu.</p>\n<p>KASİAD Yönetim Kurulu Başkanı İsmail Dinçer, kamu kurumları ile iş dünyasının doğrudan iletişim kurmasının kentin ekonomik gelişimi açısından önem taşıdığını belirterek programa katkı sunan kurum yöneticilerine ve katılımcılara teşekkür etti.</p>\n<p>KASİAD360 kapsamında düzenlenen “Kurumlar Konuşuyor” buluşmalarının, kamu ve özel sektör arasındaki iletişimi güçlendirmek ve Kahramanmaraş iş dünyasının beklentilerini ilgili kurumlara taşımak amacıyla devam etmesi hedefleniyor.</p>",
+      "image": "assets/images/news/20261229-202822-c7312d0c05f62bdd.jpg",
+      "published_at": "2026-09-22 12:00:00"
+    },
+    {
+      "slug": "haber-iklim-degisikligi-ve-gelecegin-meslekleri-konulu-soylesi",
+      "category": "etkinlikler",
+      "title": "İklim Değişikliği ve Geleceğin Meslekleri Konulu Söyleşi",
+      "summary": "KASİAD’ın düzenlediği söyleşide öğrenciler, iklim değişikliğinin iş dünyasına etkilerini ve gelecekte öne çıkacak meslekleri uzmanından dinledi.",
+      "content": "<p class=\"story-lead\"><!-- PAGE_INTRO_START -->KASİAD’ın düzenlediği söyleşide öğrenciler, iklim değişikliğinin iş dünyasına etkilerini ve gelecekte öne çıkacak meslekleri uzmanından dinledi.<!-- PAGE_INTRO_END --></p>\n<p>Kahramanmaraş Sanayici ve İş İnsanları Derneği (KASİAD), gençlerin değişen dünya koşullarına ve geleceğin mesleklerine hazırlanmasına katkı sağlamak amacıyla anlamlı bir etkinlik düzenledi. Kahramanmaraş İl Millî Eğitim Müdürlüğünün destekleriyle gerçekleştirilen “İklim Değişikliği ve Geleceğin Meslekleri” başlıklı söyleşi, Kahramanmaraş Mesleki ve Teknik Anadolu Lisesi öğrencilerini bir araya getirdi.</p>\n<h2>KASİAD YÖNETİMİ GENÇLERLE BULUŞTU</h2>\n<p>Programa Onikişubat İlçe Millî Eğitim Müdürü Harun Kurt, KASİAD Yönetim Kurulu Başkanı İsmail Dinçer, yönetim kurulu üyeleri Kübra Şirikçi Tanrıverdi, Elvin Şenel Özsolak, Çağatay Emirmahmutoğlu, Hacı Mustafa Sağ ve Merve Çelebi ile KASİAD Genel Sekreteri Ahmet Görgülü katıldı.</p>\n<p>Programın açılışında konuşan KASİAD Yönetim Kurulu Başkanı İsmail Dinçer, etkinliğe katkı sunan kurum ve paydaşlara teşekkür etti. KASİAD olarak çoğunlukla iş dünyasına yönelik faaliyetler yürüttüklerini belirten Dinçer, gençleri merkeze alan bu buluşmanın kendileri için özel bir anlam taşıdığını dile getirdi.</p>\n<h2>GELECEĞİN MESLEKLERİNİ İKLİM DEĞİŞİKLİĞİ ŞEKİLLENDİRİYOR</h2>\n<p>İl Millî Eğitim Müdür Yardımcısı Hasan Acaboğa, iklim değişikliğinin yalnızca çevreyi ilgilendiren bir sorun olmadığını, aynı zamanda ekonomik ve mesleki alanlarda köklü değişimleri beraberinde getirdiğini söyledi.</p>\n<p>Acaboğa, yenilenebilir enerji, yeşil ekonomi, sürdürülebilir tarım, çevre mühendisliği, yapay zekâ ve veri analitiği gibi alanların gelecekte daha fazla önem kazanacağını vurguladı. Bu dönüşüme uyum sağlamak için eğitimin kritik bir rol üstlendiğine dikkat çekti.</p>\n<h2>İKLİM KRİZİNİN İŞ DÜNYASINA ETKİLERİNİ ANLATTI</h2>\n<p>Söyleşinin konuk konuşmacısı iklim gazetecisi ve sürdürülebilirlik iletişim uzmanı Yasemin Mıstıkoğlu, iklim krizinin iş dünyasını ve meslek tercihlerini nasıl değiştirdiğini güncel örneklerle anlattı.</p>\n<p>Öğrencilerle deneyimlerini paylaşan Mıstıkoğlu, iklim değişikliğiyle birlikte ortaya çıkan yeni çalışma alanlarına ve geleceğin kariyer fırsatlarına dikkat çekti.</p>\n<p>Programda ayrıca İklim Pusulası Oyunu düzenlendi. Takım çalışması ve problem çözme odaklı uygulamada öğrenciler, sürdürülebilirlik konusunda farklı senaryoları değerlendirdi. Etkileşimli etkinlik sayesinde gençler, iklim krizinin etkilerini daha yakından tanıma fırsatı buldu.</p>\n<h2>KASİAD&#039;DAN GENÇLERE YÖNELİK YENİ ETKİNLİKLER</h2>\n<p>Söyleşi, öğrencilerin iklim değişikliği, geleceğin meslekleri ve yeni kariyer olanakları hakkında bilgi edinmesiyle tamamlandı.</p>\n<p>KASİAD yetkilileri, gençlerin mesleki gelişimine ve gelecek planlarına katkı sunan benzer etkinlikleri sürdürmeyi hedeflediklerini belirtti.</p>",
+      "image": "assets/images/news/20261229-204306-64550fe547020a99.jpg",
+      "published_at": "2026-02-05 12:00:00"
+    },
+    {
+      "slug": "haber-kasiaddan-kahramanmaras-is-dunyasina-yapay-zeka-egitimi",
+      "category": "etkinlikler",
+      "title": "KASİAD’dan Kahramanmaraş İş Dünyasına Yapay Zekâ Eğitimi",
+      "summary": "Kahramanmaraş Sanayici ve İş İnsanları Derneği (KASİAD), iş dünyasının dijital dönüşüm sürecine katkı sağlamak amacıyla iki gün süren yapay zekâ eğitimi düzenledi. Programda iş insanları, yapay zekâ teknolojilerinin iş süreçlerinde kullanımı ve dijital otomasyon sistemleri hakkında bilgi edindi.",
+      "content": "<p class=\"story-lead\"><!-- PAGE_INTRO_START -->Kahramanmaraş Sanayici ve İş İnsanları Derneği (KASİAD), iş dünyasının dijital dönüşüm sürecine katkı sağlamak amacıyla iki gün süren yapay zekâ eğitimi düzenledi. Programda iş insanları, yapay zekâ teknolojilerinin iş süreçlerinde kullanımı ve dijital otomasyon sistemleri hakkında bilgi edindi.<!-- PAGE_INTRO_END --></p>\n<p>Kahramanmaraş Sanayici ve İş İnsanları Derneği (KASİAD), üyelerinin dijital çağın gerekliliklerine uyum sağlaması ve rekabet gücünü artırması amacıyla yapay zekâ odaklı bir eğitim programı gerçekleştirdi.</p>\n<p>“Yapay Zekâ Temelleri: İş Dünyası için Başlangıç” başlığıyla Kahramanmaraş&#039;ta bir otelde düzenlenen program, iki gün boyunca iş dünyasının temsilcilerini bir araya getirdi.</p>\n<h2>YAPAY ZEKÂNIN İŞ DÜNYASINDAKİ KULLANIMI ANLATILDI</h2>\n<p>Eğitim programını Makine Yüksek Mühendisi, yazılımcı ve Dijital Akademi Kurucusu Melih Özbek yürüttü. ODTÜ ve Hacettepe Üniversitesi mezunu olan Özbek, katılımcılara yapay zekâ teknolojilerinin iş süreçlerine entegrasyonu konusunda teorik bilgiler verdi ve uygulamalı örnekler sundu.</p>\n<p>Program kapsamında yapay zekâ ve üretken yapay zekânın temel çalışma prensipleri, büyük dil modelleri ve bu teknolojilerle birlikte gelişen dijital araçlar ele alındı.</p>\n<p>Katılımcılar ayrıca prompt mühendisliği çalışmalarıyla yapay zekâdan daha verimli sonuçlar almanın yöntemlerini öğrendi. Agent tabanlı otomasyon sistemleri ve işletmelerde kullanılabilecek dijital iş akışları da eğitimin önemli başlıkları arasında yer aldı.</p>\n<h2>ETİK VE GÜVENİLİR YAPAY ZEKÂ KULLANIMI ÖNE ÇIKTI</h2>\n<p>Eğitimde teknolojinin yalnızca verimlilik ve hız açısından sunduğu fırsatlar değil, etik ve sorumlu kullanım ilkeleri de değerlendirildi. Katılımcılar, yapay zekâ araçlarını doğru ve güvenilir şekilde kullanmanın önemine ilişkin bilgi edindi.</p>\n<p>KASİAD yetkilileri, dijital dönüşümün ve yapay zekâ teknolojilerinin iş dünyası açısından stratejik önem taşıdığına dikkat çekti. Dernek yönetimi, üyelerin teknolojik gelişmelere uyum sağlamasına katkı sunacak eğitim ve projeleri sürdüreceklerini belirtti.</p>\n<h2>EĞİTİM SERTİFİKA TÖRENİYLE TAMAMLANDI</h2>\n<p>İş dünyasının temsilcilerinin yoğun ilgi gösterdiği iki günlük program, karşılıklı bilgi paylaşımı ve etkileşimle tamamlandı. Eğitim sürecini başarıyla tamamlayan katılımcılar, programın sonunda sertifikalarını aldı.</p>\n<p>KASİAD, bu programla Kahramanmaraş iş dünyasının yapay zekâ ve dijital dönüşüm alanındaki bilgi birikimini geliştirmeye yönelik çalışmalarına bir yenisini ekledi.</p>",
+      "image": "assets/images/news/20261229-200242-b68bc77b018178b2.jpg",
+      "published_at": "2026-01-16 12:00:00"
+    },
+    {
+      "slug": "haber-responsible-yesil-mutabakat-toplantisi",
+      "category": "etkinlikler",
+      "title": "Responsible® Yeşil Mutabakat Toplantısı",
+      "summary": "Ticaret Bakanlığı uzmanları ve yaklaşık 100 sanayicinin katılımıyla gerçekleştirilen toplantıda, yeşil dönüşüm, sürdürülebilir üretim, ihracat teşvikleri ve uluslararası rekabetçilik destekleri ele alındı.",
+      "content": "<p class=\"story-lead\"><!-- PAGE_INTRO_START -->Ticaret Bakanlığı uzmanları ve yaklaşık 100 sanayicinin katılımıyla gerçekleştirilen toplantıda, yeşil dönüşüm, sürdürülebilir üretim, ihracat teşvikleri ve uluslararası rekabetçilik destekleri ele alındı.<!-- PAGE_INTRO_END --></p>\n<p>25 Aralık 2025 tarihinde Ticaret Bakanlığı uzmanları ve yaklaşık 100 sanayicinin katılımıyla <strong>Responsible® Yeşil Mutabakat Toplantısı</strong> gerçekleştirildi.</p>\n<p>Toplantıda yeşil dönüşüm, sürdürülebilir üretim, ihracat teşvikleri ve uluslararası rekabetçilik destekleri kapsamlı şekilde ele alındı.</p>",
+      "image": "assets/images/news/20261229-214825-af6cab8202d945b6.jpg",
+      "published_at": "2025-12-25 12:00:00"
+    },
+    {
+      "slug": "haber-2-kahramanmaras-ekonomi-zirvesi",
+      "category": "etkinlikler",
+      "title": "2. Kahramanmaraş Ekonomi Zirvesi",
+      "summary": "Alanında uzman isimlerin katılımıyla gerçekleştirilen zirvede, Türkiye ekonomisi, finansmana erişim, uluslararası ticaret fırsatları ve Kahramanmaraş ekonomisinin geleceği dört kapsamlı panelde değerlendirildi.",
+      "content": "<p class=\"story-lead\"><!-- PAGE_INTRO_START -->Alanında uzman isimlerin katılımıyla gerçekleştirilen zirvede, Türkiye ekonomisi, finansmana erişim, uluslararası ticaret fırsatları ve Kahramanmaraş ekonomisinin geleceği dört kapsamlı panelde değerlendirildi.<!-- PAGE_INTRO_END --></p>\n<p>5–6 Kasım 2025 tarihlerinde alanında uzman isimlerin katılımıyla gerçekleştirilen <strong>2. Kahramanmaraş Ekonomi Zirvesi</strong>, iş dünyasının yoğun ilgisiyle tamamlandı.</p>\n<p>Zirvede Türkiye ekonomisi, finansmana erişim, uluslararası ticaret fırsatları ve Kahramanmaraş ekonomisinin geleceği dört kapsamlı panelde değerlendirildi.</p>",
+      "image": "assets/images/news/20261229-214615-4503efd35a19c75d.jpg",
+      "published_at": "2025-11-05 12:00:00"
+    },
+    {
+      "slug": "haber-4-kasiad-odulleri",
+      "category": "etkinlikler",
+      "title": "4. KASİAD Ödülleri",
+      "summary": "İş, sanat, spor ve bürokrasi dünyasının önemli isimlerini buluşturan ödül töreninde, Kahramanmaraş’a değer katan kişi, kurum ve kuruluşlar 12 farklı kategoride ödüllendirildi.",
+      "content": "<p class=\"story-lead\"><!-- PAGE_INTRO_START -->İş, sanat, spor ve bürokrasi dünyasının önemli isimlerini buluşturan ödül töreninde, Kahramanmaraş’a değer katan kişi, kurum ve kuruluşlar 12 farklı kategoride ödüllendirildi.<!-- PAGE_INTRO_END --></p>\n<p>15 Ekim 2025 tarihinde düzenlenen <strong>4. KASİAD Ödülleri</strong> töreni; iş, sanat, spor ve bürokrasi dünyasının önemli isimlerini bir araya getirdi.</p>\n<p>Törende Kahramanmaraş’a değer katan kişi, kurum ve kuruluşlar 12 farklı kategoride ödüllendirildi.</p>",
+      "image": "assets/images/news/20261229-214511-7670a173d3b23170.jpg",
+      "published_at": "2025-10-15 12:00:00"
+    },
+    {
+      "slug": "haber-ica-workshop-turkiye-calistayi",
+      "category": "etkinlikler",
+      "title": "ICA Workshop Türkiye Çalıştayı",
+      "summary": "Uluslararası Pamuk Birliği (ICA) iş birliğiyle 20’den fazla ilden 30’u aşkın firmanın katılımıyla düzenlenen çalıştayda, uluslararası pamuk ticaretinin kuralları ve küresel iş birliği fırsatları ele alındı.",
+      "content": "<p class=\"story-lead\"><!-- PAGE_INTRO_START -->Uluslararası Pamuk Birliği (ICA) iş birliğiyle 20’den fazla ilden 30’u aşkın firmanın katılımıyla düzenlenen çalıştayda, uluslararası pamuk ticaretinin kuralları ve küresel iş birliği fırsatları ele alındı.<!-- PAGE_INTRO_END --></p>\n<p>23–24 Eylül 2025 tarihlerinde Uluslararası Pamuk Birliği (ICA) iş birliğiyle düzenlenen <strong>ICA Workshop Türkiye Çalıştayı</strong>, 20’den fazla ilden 30’u aşkın firmanın katılımıyla gerçekleştirildi.</p>\n<p>Çalıştayda uluslararası pamuk ticaretinin kuralları, sektörel standartlar ve küresel iş birliği fırsatları kapsamlı biçimde ele alındı.</p>",
+      "image": "assets/images/news/20261229-214415-3d883fd6fa05fcc6.jpg",
+      "published_at": "2025-09-23 12:00:00"
+    }
+  ],
+  "press": [
+    {
+      "url": "https://www.habermerkezi46.com/ismail-dincer-isletmelerin-finansal-gucunu-korumasi-icin-duzenlenen-egitim-calismalari-onem-tasiyor/35259/",
+      "image": "assets/press/finansal-raporlama.jpg",
+      "source": "Haber Merkezi 46",
+      "date": "06 Kasım 2026",
+      "title": "İşletmelerin finansal gücünü koruması için eğitim çalışmaları önem taşıyor",
+      "summary": "KASİAD 360 kapsamında gerçekleştirilen ileri düzey finansal raporlama eğitimi basında yer aldı."
+    },
+    {
+      "url": "https://www.marasbugun.com.tr/video/kasiad-baskani-dincer-biz-de-gururluyuz",
+      "image": "assets/press/oduller-gurur.jpg",
+      "source": "Maraş Bugün",
+      "date": "21 Ekim 2026",
+      "title": "KASİAD Başkanı Dinçer: Biz de gururluyuz",
+      "summary": "Beşinci KASİAD Ödülleri ve organizasyonun gelecek dönem hedefleri."
+    },
+    {
+      "url": "https://www.habernik.com.tr/kasiad-odul-gecesinde-kahramanmarasin-basari-hikayeleri-odullendirildi/",
+      "image": "assets/press/odul-gecesi.jpg",
+      "source": "Habernik",
+      "date": "21 Ekim 2026",
+      "title": "Kahramanmaraş’ın başarı hikâyeleri ödüllendirildi",
+      "summary": "KASİAD Ödül Gecesi’nde iş, kamu, akademi ve sanat dünyası bir araya geldi."
+    },
+    {
+      "url": "https://www.aksutvhaber.net/kasiad360ta-kurumlar-konusuyor-ruzgari-ismail-dincer-kent-ekonomisini-degerlendirdi",
+      "image": "assets/press/kurumlar-konusuyor.jpg",
+      "source": "Aksu TV Haber",
+      "date": "23 Eylül 2026",
+      "title": "KASİAD360’ta “Kurumlar Konuşuyor” buluşması",
+      "summary": "Kent ekonomisi, üretim, yatırım ve istihdam başlıkları kamu temsilcileriyle değerlendirildi."
+    },
+    {
+      "url": "https://www.memleket46.com/yazarlar/bekir-dogan/kasiad-ve-sanayi/1333/",
+      "image": "assets/press/kasiad-ve-sanayi.jpg",
+      "source": "Memleket 46",
+      "date": "16 Eylül 2026",
+      "title": "KASİAD ve sanayi",
+      "summary": "Kahramanmaraş sanayisi, ekonomi, ihracat ve iş dünyasının ortak gündemi üzerine bir değerlendirme."
+    },
+    {
+      "url": "https://www.ekonomigazetesi.com/kahramanmaras/kasiad-16-olagan-genel-kurulu-gerceklestirildi-yeni-yonetim-ve-kurullar-belirlendi-79450",
+      "image": "assets/press/genel-kurul.jpg",
+      "source": "Ekonomi Gazetesi",
+      "date": "16 Mayıs 2026",
+      "title": "KASİAD’da İsmail Dinçer güven tazeledi",
+      "summary": "16. Olağan Genel Kurul ve yeni dönemde görev alan yönetim ve kurullar."
+    }
+  ]
+}

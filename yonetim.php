@@ -40,7 +40,7 @@ include __DIR__ . '/includes/header.php';
 <div class="page-hero">
     <div class="container">
         <h1><?= e($groups[$currentGroup]) ?></h1>
-        <p class="subtitle">Kahramanmaraş Sanayici ve İşinsanları Derneği Kurumsal Yönetim Organları</p>
+        <p class="subtitle">Kahramanmaraş Sanayici ve İş İnsanları Derneği Kurumsal Yönetim Organları</p>
         <ul class="breadcrumb">
             <li><a href="<?= e(url('index.php')) ?>">Anasayfa</a></li>
             <li><a href="<?= e(url('sayfa.php?slug=tarihce')) ?>">Kurumsal</a></li>
@@ -67,6 +67,14 @@ include __DIR__ . '/includes/header.php';
         </aside>
 
         <div>
+            <?php if ($currentGroup === 'yonetim-kurulu'): ?>
+                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:20px;">
+                    <div style="font-size:14px; color:var(--kasiad-muted);">
+                        13 Mayıs 2026 tarihli <strong>16. Olağan Genel Kurulda</strong> seçilen Yönetim Kurulu.
+                    </div>
+                    <span class="period-badge"><i class="fa-regular fa-calendar-check" style="color:var(--kasiad-red);"></i> 2026–2029 Dönemi</span>
+                </div>
+            <?php endif; ?>
             <?php if (empty($members)): ?>
                 <div class="content-card">
                     <p>Bu kurul için kayıtlı liste yakında güncellenecektir.</p>

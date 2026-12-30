@@ -36,8 +36,13 @@ $mode = get_setting('vakifbank_mode', 'demo');
 $apiType = get_setting('vakifbank_api_type', 'common_payment');
 $hasPassword = get_setting('vakifbank_password', '') !== '';
 
-admin_header('VakıfBank Sanal POS Ayarları', 'pos');
+admin_header('Aidat Tutarı ve VakıfBank POS Ayarları', 'pos');
 ?>
+
+<div class="sub-tabs">
+    <a href="<?= e(url('admin/odemeler.php')) ?>" class="btn btn-secondary">Gelen Tahsilatlar</a>
+    <a href="<?= e(url('admin/pos-ayarlari.php')) ?>" class="btn btn-primary">Aidat Tutarı &amp; VakıfBank POS Ayarları</a>
+</div>
 
 <?php if ($alert): ?>
     <div class="alert alert-<?= e($alert['type']) ?>"><?= e($alert['msg']) ?></div>
@@ -85,8 +90,8 @@ admin_header('VakıfBank Sanal POS Ayarları', 'pos');
             </div>
 
             <div class="form-group">
-                <label class="form-label">Varsayılan Yıllık Aidat Tutarı (TL)</label>
-                <input type="number" step="0.01" name="default_annual_dues" class="form-control" value="<?= e(get_setting('default_annual_dues', '15000.00')) ?>">
+                <label class="form-label">Varsayılan Aidat Tutarı (TL — Boş bırakılırsa tutarı üye girer)</label>
+                <input type="number" step="0.01" min="0" name="default_annual_dues" class="form-control" value="<?= e(get_setting('default_annual_dues', '')) ?>" placeholder="Serbest tutar için boş bırakın">
             </div>
 
             <div class="form-group full">

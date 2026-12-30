@@ -67,7 +67,7 @@ include __DIR__ . '/includes/header.php';
 </div>
 
 <section class="section">
-    <div class="container" style="display:grid; grid-template-columns: 1fr 1.15fr; gap:30px; align-items:start;">
+    <div class="container split-grid equal">
         <div class="content-card">
             <h3 style="margin-top:0; color:var(--kasiad-navy);">Firma Rehber Bilgilerim</h3>
             <?php if ($alert): ?>
@@ -107,8 +107,13 @@ include __DIR__ . '/includes/header.php';
         <div class="content-card">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; flex-wrap:wrap; gap:10px;">
                 <h3 style="margin:0; color:var(--kasiad-navy);">Aidat Bilgisi &amp; Ödeme Geçmişim</h3>
+                <?php
+                $memberDuesVal = (float)($member['annual_dues'] ?? 0) > 0
+                    ? (float)$member['annual_dues']
+                    : (float)get_setting('default_annual_dues', '');
+                ?>
                 <span style="background:var(--kasiad-red-soft); color:var(--kasiad-red); padding:6px 12px; border-radius:6px; font-weight:700; font-size:13px;">
-                    Yıllık Aidat: <?= e(format_money($member['annual_dues'] ?? get_setting('default_annual_dues', '15000'))) ?>
+                    <?= $memberDuesVal > 0 ? 'Tanımlı Aidat: ' . e(format_money($memberDuesVal)) : 'Online Ödeme: Tutarı Siz Seçin' ?>
                 </span>
             </div>
 
